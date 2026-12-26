@@ -1,0 +1,2401 @@
+﻿id_atendimento,id_atendente,data_atendimento,canal,categoria,duracao_segundos,resolvido
+1,1,2026-07-01,Chat,Suporte técnico,271,1
+2,3,2026-07-01,Telefone,Informações,388,1
+3,8,2026-07-01,Chat,Cadastro,448,1
+4,5,2026-07-01,Telefone,Cadastro,116,1
+5,6,2026-07-01,E-mail,Financeiro,384,1
+6,12,2026-07-01,Telefone,Informações,623,1
+7,9,2026-07-01,Chat,Financeiro,509,1
+8,1,2026-07-02,Telefone,Suporte técnico,614,1
+9,3,2026-07-02,Chat,Financeiro,420,1
+10,3,2026-07-02,Telefone,Financeiro,544,1
+11,3,2026-07-02,Telefone,Financeiro,529,0
+12,3,2026-07-02,Telefone,Informações,340,1
+13,5,2026-07-02,E-mail,Financeiro,471,1
+14,7,2026-07-02,Chat,Suporte técnico,255,1
+15,7,2026-07-02,E-mail,Cadastro,305,1
+16,6,2026-07-02,E-mail,Cadastro,441,1
+17,10,2026-07-02,Telefone,Financeiro,448,1
+18,9,2026-07-02,Telefone,Suporte técnico,437,0
+19,9,2026-07-02,Chat,Financeiro,521,1
+20,2,2026-07-03,Chat,Cadastro,575,1
+21,4,2026-07-03,Telefone,Suporte técnico,424,1
+22,4,2026-07-03,Chat,Cadastro,357,1
+23,2,2026-07-03,Chat,Suporte técnico,544,0
+24,5,2026-07-03,Chat,Suporte técnico,439,1
+25,5,2026-07-03,Telefone,Financeiro,378,0
+26,8,2026-07-03,Telefone,Cadastro,281,1
+27,5,2026-07-03,Chat,Suporte técnico,400,1
+28,10,2026-07-03,Telefone,Informações,615,1
+29,12,2026-07-03,Chat,Financeiro,478,0
+30,12,2026-07-03,Chat,Financeiro,472,0
+31,10,2026-07-03,Chat,Informações,343,0
+32,9,2026-07-03,Chat,Financeiro,374,0
+33,1,2026-07-04,Telefone,Financeiro,425,1
+34,1,2026-07-04,Telefone,Financeiro,376,1
+35,2,2026-07-04,Chat,Informações,394,1
+36,2,2026-07-04,Chat,Suporte técnico,467,1
+37,1,2026-07-04,Chat,Financeiro,400,1
+38,3,2026-07-04,Telefone,Financeiro,535,0
+39,1,2026-07-04,E-mail,Suporte técnico,387,1
+40,5,2026-07-04,E-mail,Financeiro,501,1
+41,6,2026-07-04,Chat,Financeiro,338,1
+42,5,2026-07-04,Telefone,Informações,387,1
+43,7,2026-07-04,Chat,Cadastro,481,1
+44,6,2026-07-04,Chat,Financeiro,381,1
+45,9,2026-07-04,Chat,Suporte técnico,331,1
+46,9,2026-07-04,Telefone,Financeiro,392,1
+47,10,2026-07-04,Telefone,Financeiro,542,1
+48,12,2026-07-04,E-mail,Cadastro,468,1
+49,9,2026-07-04,E-mail,Financeiro,683,1
+50,3,2026-07-05,Telefone,Financeiro,438,1
+51,4,2026-07-05,Telefone,Suporte técnico,400,1
+52,2,2026-07-05,Telefone,Cadastro,479,1
+53,5,2026-07-05,Chat,Suporte técnico,513,1
+54,5,2026-07-05,Chat,Cadastro,333,1
+55,7,2026-07-05,Chat,Suporte técnico,359,0
+56,8,2026-07-05,Telefone,Financeiro,291,1
+57,8,2026-07-05,Telefone,Suporte técnico,358,1
+58,9,2026-07-05,Telefone,Financeiro,416,1
+59,10,2026-07-05,Chat,Informações,391,1
+60,12,2026-07-05,Chat,Financeiro,390,0
+61,3,2026-07-06,Telefone,Financeiro,460,1
+62,1,2026-07-06,Chat,Financeiro,201,0
+63,3,2026-07-06,Telefone,Financeiro,471,1
+64,2,2026-07-06,Telefone,Informações,447,0
+65,6,2026-07-06,Telefone,Cadastro,418,1
+66,5,2026-07-06,E-mail,Financeiro,136,1
+67,5,2026-07-06,Telefone,Financeiro,179,1
+68,5,2026-07-06,E-mail,Financeiro,347,1
+69,6,2026-07-06,Telefone,Cadastro,431,1
+70,7,2026-07-06,Chat,Suporte técnico,384,1
+71,6,2026-07-06,Telefone,Cadastro,294,1
+72,7,2026-07-06,Telefone,Suporte técnico,377,1
+73,10,2026-07-06,Chat,Financeiro,485,1
+74,12,2026-07-06,Chat,Suporte técnico,558,0
+75,12,2026-07-06,Telefone,Financeiro,497,0
+76,9,2026-07-06,Telefone,Suporte técnico,597,1
+77,12,2026-07-06,Telefone,Financeiro,552,1
+78,10,2026-07-06,Telefone,Financeiro,471,1
+79,4,2026-07-07,E-mail,Suporte técnico,435,1
+80,1,2026-07-07,Chat,Suporte técnico,514,0
+81,3,2026-07-07,E-mail,Financeiro,431,1
+82,8,2026-07-07,Chat,Financeiro,363,1
+83,7,2026-07-07,Telefone,Cadastro,381,1
+84,7,2026-07-07,Telefone,Cadastro,437,1
+85,7,2026-07-07,Telefone,Suporte técnico,497,1
+86,5,2026-07-07,Chat,Informações,383,1
+87,8,2026-07-07,Chat,Informações,522,1
+88,12,2026-07-07,Telefone,Cadastro,564,1
+89,10,2026-07-07,Telefone,Informações,479,1
+90,11,2026-07-07,Chat,Financeiro,403,1
+91,11,2026-07-07,Chat,Financeiro,587,0
+92,9,2026-07-07,Chat,Financeiro,423,0
+93,9,2026-07-07,Telefone,Informações,506,1
+94,11,2026-07-07,Telefone,Financeiro,440,1
+95,4,2026-07-08,Telefone,Financeiro,335,1
+96,4,2026-07-08,Telefone,Suporte técnico,389,1
+97,7,2026-07-08,Telefone,Suporte técnico,444,1
+98,10,2026-07-08,Telefone,Financeiro,572,0
+99,12,2026-07-08,Chat,Financeiro,382,1
+100,12,2026-07-08,Chat,Cadastro,528,0
+101,12,2026-07-08,Chat,Suporte técnico,447,1
+102,4,2026-07-09,Telefone,Financeiro,454,1
+103,2,2026-07-09,E-mail,Suporte técnico,470,0
+104,4,2026-07-09,Telefone,Cadastro,385,1
+105,3,2026-07-09,Telefone,Financeiro,324,0
+106,2,2026-07-09,Telefone,Suporte técnico,310,1
+107,4,2026-07-09,E-mail,Cadastro,256,1
+108,3,2026-07-09,E-mail,Cadastro,438,0
+109,1,2026-07-09,Telefone,Financeiro,602,0
+110,3,2026-07-09,Chat,Suporte técnico,331,1
+111,7,2026-07-09,Chat,Suporte técnico,403,1
+112,6,2026-07-09,Telefone,Cadastro,152,1
+113,8,2026-07-09,Chat,Financeiro,390,1
+114,7,2026-07-09,E-mail,Financeiro,513,1
+115,5,2026-07-09,Telefone,Financeiro,348,1
+116,8,2026-07-09,Telefone,Cadastro,431,1
+117,7,2026-07-09,Telefone,Cadastro,422,1
+118,5,2026-07-09,Telefone,Informações,463,1
+119,7,2026-07-09,Telefone,Cadastro,257,0
+120,11,2026-07-09,Chat,Financeiro,582,0
+121,11,2026-07-09,Telefone,Financeiro,529,1
+122,9,2026-07-09,Chat,Financeiro,693,1
+123,3,2026-07-10,Chat,Suporte técnico,343,1
+124,1,2026-07-10,Telefone,Cadastro,321,1
+125,6,2026-07-10,Chat,Financeiro,495,0
+126,8,2026-07-10,Telefone,Financeiro,187,1
+127,5,2026-07-10,Telefone,Financeiro,213,1
+128,7,2026-07-10,Chat,Informações,174,1
+129,10,2026-07-10,Telefone,Financeiro,571,1
+130,12,2026-07-10,Telefone,Suporte técnico,488,1
+131,11,2026-07-10,Chat,Financeiro,530,1
+132,11,2026-07-10,Telefone,Financeiro,479,1
+133,2,2026-07-11,Chat,Financeiro,504,0
+134,1,2026-07-11,Telefone,Suporte técnico,438,1
+135,6,2026-07-11,Telefone,Financeiro,366,1
+136,6,2026-07-11,Telefone,Suporte técnico,397,1
+137,5,2026-07-11,Chat,Financeiro,325,1
+138,7,2026-07-11,Telefone,Cadastro,459,1
+139,11,2026-07-11,Chat,Financeiro,628,1
+140,10,2026-07-11,Telefone,Cadastro,491,1
+141,11,2026-07-11,Chat,Suporte técnico,766,1
+142,11,2026-07-11,Telefone,Suporte técnico,505,1
+143,12,2026-07-11,Telefone,Financeiro,478,1
+144,9,2026-07-11,Chat,Informações,533,1
+145,1,2026-07-12,Telefone,Suporte técnico,267,1
+146,4,2026-07-12,Chat,Informações,305,1
+147,2,2026-07-12,Telefone,Cadastro,429,1
+148,1,2026-07-12,Telefone,Financeiro,499,1
+149,4,2026-07-12,Telefone,Cadastro,441,1
+150,2,2026-07-12,Chat,Financeiro,441,1
+151,3,2026-07-12,Chat,Suporte técnico,432,1
+152,5,2026-07-12,Chat,Financeiro,470,0
+153,8,2026-07-12,Chat,Cadastro,301,1
+154,8,2026-07-12,Telefone,Financeiro,147,1
+155,8,2026-07-12,Chat,Suporte técnico,339,1
+156,5,2026-07-12,Chat,Suporte técnico,278,1
+157,7,2026-07-12,Telefone,Suporte técnico,343,1
+158,12,2026-07-12,Telefone,Informações,614,1
+159,9,2026-07-12,Chat,Suporte técnico,420,1
+160,3,2026-07-13,Chat,Informações,387,1
+161,4,2026-07-13,Chat,Financeiro,409,0
+162,4,2026-07-13,Chat,Informações,250,0
+163,1,2026-07-13,Telefone,Suporte técnico,317,1
+164,5,2026-07-13,Chat,Cadastro,257,1
+165,6,2026-07-13,Telefone,Cadastro,210,0
+166,7,2026-07-13,Chat,Financeiro,626,1
+167,5,2026-07-13,Chat,Suporte técnico,388,1
+168,7,2026-07-13,Telefone,Suporte técnico,378,1
+169,5,2026-07-13,Telefone,Suporte técnico,411,1
+170,6,2026-07-13,Telefone,Informações,311,1
+171,5,2026-07-13,Chat,Suporte técnico,249,1
+172,12,2026-07-13,Chat,Suporte técnico,613,1
+173,4,2026-07-14,Telefone,Suporte técnico,496,1
+174,4,2026-07-14,Telefone,Suporte técnico,318,1
+175,3,2026-07-14,Telefone,Financeiro,425,1
+176,1,2026-07-14,Telefone,Suporte técnico,323,1
+177,3,2026-07-14,Telefone,Cadastro,373,1
+178,2,2026-07-14,E-mail,Suporte técnico,474,1
+179,8,2026-07-14,Telefone,Cadastro,231,1
+180,5,2026-07-14,Telefone,Suporte técnico,257,1
+181,5,2026-07-14,Chat,Financeiro,344,1
+182,7,2026-07-14,Chat,Financeiro,344,1
+183,8,2026-07-14,Telefone,Cadastro,389,1
+184,6,2026-07-14,Chat,Financeiro,264,0
+185,7,2026-07-14,Telefone,Financeiro,428,1
+186,5,2026-07-14,Chat,Financeiro,318,1
+187,9,2026-07-14,E-mail,Financeiro,619,1
+188,10,2026-07-14,Telefone,Cadastro,434,1
+189,12,2026-07-14,E-mail,Financeiro,472,1
+190,10,2026-07-14,E-mail,Cadastro,594,1
+191,3,2026-07-15,Telefone,Suporte técnico,405,1
+192,2,2026-07-15,Chat,Cadastro,288,1
+193,1,2026-07-15,Telefone,Financeiro,436,1
+194,7,2026-07-15,Telefone,Suporte técnico,373,1
+195,7,2026-07-15,E-mail,Cadastro,443,1
+196,5,2026-07-15,Chat,Informações,520,1
+197,7,2026-07-15,Chat,Cadastro,559,1
+198,5,2026-07-15,Telefone,Informações,300,1
+199,5,2026-07-15,Chat,Financeiro,284,1
+200,7,2026-07-15,Telefone,Informações,352,1
+201,6,2026-07-15,E-mail,Suporte técnico,285,1
+202,12,2026-07-15,E-mail,Financeiro,584,1
+203,11,2026-07-15,Telefone,Suporte técnico,344,1
+204,9,2026-07-15,Chat,Informações,551,1
+205,11,2026-07-15,E-mail,Financeiro,521,1
+206,12,2026-07-15,Chat,Cadastro,454,0
+207,10,2026-07-15,Chat,Suporte técnico,511,1
+208,11,2026-07-15,Chat,Suporte técnico,436,1
+209,10,2026-07-15,Chat,Informações,318,1
+210,12,2026-07-15,Chat,Financeiro,394,1
+211,1,2026-07-16,Chat,Financeiro,528,1
+212,4,2026-07-16,Telefone,Financeiro,465,1
+213,1,2026-07-16,Chat,Financeiro,357,1
+214,3,2026-07-16,Telefone,Suporte técnico,391,1
+215,5,2026-07-16,Telefone,Cadastro,502,0
+216,7,2026-07-16,Telefone,Suporte técnico,557,1
+217,10,2026-07-16,Chat,Suporte técnico,524,0
+218,9,2026-07-16,Telefone,Cadastro,648,1
+219,4,2026-07-17,Telefone,Cadastro,496,1
+220,4,2026-07-17,E-mail,Financeiro,354,0
+221,2,2026-07-17,Chat,Suporte técnico,560,0
+222,4,2026-07-17,Chat,Financeiro,469,1
+223,2,2026-07-17,Telefone,Cadastro,405,0
+224,3,2026-07-17,Chat,Suporte técnico,554,1
+225,6,2026-07-17,Telefone,Suporte técnico,271,1
+226,6,2026-07-17,Telefone,Suporte técnico,254,1
+227,8,2026-07-17,Chat,Financeiro,372,1
+228,8,2026-07-17,Chat,Informações,308,1
+229,5,2026-07-17,Telefone,Cadastro,255,1
+230,5,2026-07-17,Telefone,Financeiro,429,1
+231,8,2026-07-17,Telefone,Suporte técnico,297,0
+232,7,2026-07-17,Chat,Cadastro,324,1
+233,6,2026-07-17,E-mail,Financeiro,363,1
+234,9,2026-07-17,Chat,Suporte técnico,529,1
+235,10,2026-07-17,Telefone,Financeiro,641,1
+236,9,2026-07-17,Chat,Cadastro,524,1
+237,11,2026-07-17,Telefone,Financeiro,531,1
+238,11,2026-07-17,Chat,Financeiro,484,1
+239,11,2026-07-17,Chat,Cadastro,436,1
+240,3,2026-07-18,Telefone,Suporte técnico,413,1
+241,4,2026-07-18,Telefone,Financeiro,568,1
+242,1,2026-07-18,Telefone,Suporte técnico,374,0
+243,2,2026-07-18,Telefone,Suporte técnico,432,1
+244,8,2026-07-18,Chat,Financeiro,397,1
+245,5,2026-07-18,Chat,Financeiro,259,0
+246,5,2026-07-18,Telefone,Suporte técnico,430,0
+247,8,2026-07-18,Chat,Financeiro,333,1
+248,6,2026-07-18,Telefone,Suporte técnico,319,0
+249,9,2026-07-18,Telefone,Suporte técnico,420,1
+250,9,2026-07-18,Telefone,Financeiro,609,1
+251,12,2026-07-18,Telefone,Financeiro,402,1
+252,12,2026-07-18,Telefone,Financeiro,484,1
+253,9,2026-07-18,Chat,Cadastro,580,1
+254,2,2026-07-19,Chat,Suporte técnico,437,1
+255,1,2026-07-19,Chat,Suporte técnico,447,1
+256,3,2026-07-19,Telefone,Financeiro,208,1
+257,2,2026-07-19,Chat,Financeiro,319,1
+258,3,2026-07-19,Chat,Financeiro,416,1
+259,1,2026-07-19,Telefone,Financeiro,329,0
+260,2,2026-07-19,Telefone,Financeiro,404,1
+261,6,2026-07-19,Telefone,Cadastro,345,1
+262,5,2026-07-19,E-mail,Financeiro,298,1
+263,8,2026-07-19,E-mail,Financeiro,376,1
+264,7,2026-07-19,Chat,Suporte técnico,196,1
+265,10,2026-07-19,Telefone,Financeiro,542,1
+266,10,2026-07-19,Chat,Suporte técnico,645,0
+267,9,2026-07-19,Telefone,Informações,545,1
+268,2,2026-07-20,Telefone,Cadastro,357,1
+269,1,2026-07-20,E-mail,Financeiro,470,1
+270,3,2026-07-20,Telefone,Financeiro,500,1
+271,4,2026-07-20,Telefone,Suporte técnico,443,1
+272,3,2026-07-20,Chat,Suporte técnico,534,1
+273,5,2026-07-20,Chat,Suporte técnico,511,1
+274,5,2026-07-20,Chat,Suporte técnico,493,1
+275,7,2026-07-20,Chat,Financeiro,373,1
+276,5,2026-07-20,Chat,Cadastro,442,1
+277,6,2026-07-20,Chat,Cadastro,438,1
+278,7,2026-07-20,Chat,Suporte técnico,431,1
+279,12,2026-07-20,E-mail,Financeiro,464,1
+280,11,2026-07-20,Chat,Cadastro,528,0
+281,3,2026-07-21,Telefone,Financeiro,332,1
+282,2,2026-07-21,Chat,Cadastro,346,0
+283,2,2026-07-21,Telefone,Cadastro,393,0
+284,3,2026-07-21,Chat,Cadastro,549,0
+285,5,2026-07-21,Chat,Suporte técnico,303,1
+286,6,2026-07-21,Chat,Suporte técnico,370,1
+287,8,2026-07-21,E-mail,Financeiro,202,1
+288,7,2026-07-21,Chat,Cadastro,414,1
+289,6,2026-07-21,Telefone,Financeiro,196,0
+290,11,2026-07-21,Telefone,Suporte técnico,420,1
+291,12,2026-07-21,Telefone,Financeiro,568,1
+292,3,2026-07-22,Telefone,Suporte técnico,516,1
+293,2,2026-07-22,Telefone,Cadastro,338,0
+294,1,2026-07-22,Chat,Cadastro,459,1
+295,2,2026-07-22,Telefone,Suporte técnico,390,0
+296,2,2026-07-22,Telefone,Financeiro,536,1
+297,6,2026-07-22,Chat,Suporte técnico,321,1
+298,5,2026-07-22,Telefone,Cadastro,334,1
+299,1,2026-07-23,Telefone,Cadastro,486,1
+300,2,2026-07-23,Telefone,Financeiro,334,1
+301,1,2026-07-23,Chat,Cadastro,419,1
+302,3,2026-07-23,Telefone,Informações,415,1
+303,2,2026-07-23,Telefone,Cadastro,465,0
+304,4,2026-07-23,Chat,Financeiro,284,1
+305,7,2026-07-23,Chat,Financeiro,351,1
+306,8,2026-07-23,Telefone,Informações,173,1
+307,8,2026-07-23,Telefone,Cadastro,530,1
+308,9,2026-07-23,Telefone,Financeiro,397,0
+309,9,2026-07-23,Chat,Financeiro,532,0
+310,11,2026-07-23,Telefone,Cadastro,493,1
+311,12,2026-07-23,Telefone,Suporte técnico,550,1
+312,1,2026-07-24,Telefone,Financeiro,508,1
+313,3,2026-07-24,Chat,Cadastro,526,0
+314,2,2026-07-24,Telefone,Financeiro,617,1
+315,7,2026-07-24,Telefone,Suporte técnico,296,1
+316,5,2026-07-24,Chat,Financeiro,365,1
+317,8,2026-07-24,Telefone,Financeiro,233,1
+318,7,2026-07-24,Chat,Cadastro,395,1
+319,6,2026-07-24,Chat,Suporte técnico,124,0
+320,5,2026-07-24,Telefone,Informações,346,1
+321,9,2026-07-24,Telefone,Suporte técnico,509,1
+322,11,2026-07-24,Chat,Cadastro,551,1
+323,12,2026-07-24,Telefone,Suporte técnico,411,1
+324,9,2026-07-24,Telefone,Financeiro,485,1
+325,10,2026-07-24,Telefone,Suporte técnico,587,1
+326,12,2026-07-24,Telefone,Financeiro,470,0
+327,2,2026-07-25,Telefone,Suporte técnico,310,0
+328,3,2026-07-25,Telefone,Cadastro,582,1
+329,2,2026-07-25,Telefone,Financeiro,533,0
+330,1,2026-07-25,Telefone,Financeiro,470,1
+331,3,2026-07-25,Telefone,Cadastro,354,1
+332,4,2026-07-25,Telefone,Suporte técnico,346,1
+333,3,2026-07-25,Chat,Cadastro,361,1
+334,8,2026-07-25,Telefone,Suporte técnico,458,1
+335,7,2026-07-25,Chat,Suporte técnico,220,1
+336,6,2026-07-25,Chat,Financeiro,578,1
+337,7,2026-07-25,Telefone,Cadastro,430,1
+338,7,2026-07-25,Chat,Financeiro,491,1
+339,9,2026-07-25,Telefone,Financeiro,556,1
+340,12,2026-07-25,E-mail,Financeiro,489,1
+341,9,2026-07-25,Chat,Informações,511,0
+342,9,2026-07-25,Telefone,Financeiro,454,1
+343,10,2026-07-25,Telefone,Informações,253,0
+344,4,2026-07-26,Chat,Financeiro,168,1
+345,4,2026-07-26,Telefone,Suporte técnico,477,0
+346,4,2026-07-26,Telefone,Cadastro,413,1
+347,3,2026-07-26,Telefone,Suporte técnico,552,1
+348,6,2026-07-26,E-mail,Suporte técnico,471,1
+349,5,2026-07-26,Telefone,Cadastro,326,1
+350,8,2026-07-26,Telefone,Financeiro,332,0
+351,7,2026-07-26,Telefone,Informações,525,1
+352,7,2026-07-26,Chat,Informações,340,0
+353,9,2026-07-26,Chat,Cadastro,519,1
+354,10,2026-07-26,Chat,Suporte técnico,609,1
+355,11,2026-07-26,Chat,Financeiro,634,1
+356,12,2026-07-26,E-mail,Financeiro,578,1
+357,1,2026-07-27,Chat,Suporte técnico,457,1
+358,1,2026-07-27,Chat,Suporte técnico,393,1
+359,3,2026-07-27,Telefone,Cadastro,553,1
+360,6,2026-07-27,Telefone,Cadastro,321,1
+361,6,2026-07-27,Telefone,Suporte técnico,411,1
+362,8,2026-07-27,Telefone,Financeiro,301,1
+363,6,2026-07-27,Telefone,Informações,328,1
+364,6,2026-07-27,Chat,Cadastro,303,1
+365,12,2026-07-27,Telefone,Financeiro,522,0
+366,10,2026-07-27,Telefone,Cadastro,571,0
+367,1,2026-07-28,Telefone,Financeiro,378,1
+368,4,2026-07-28,Telefone,Financeiro,335,1
+369,4,2026-07-28,E-mail,Cadastro,336,1
+370,4,2026-07-28,Chat,Informações,549,1
+371,6,2026-07-28,E-mail,Suporte técnico,377,1
+372,6,2026-07-28,Chat,Cadastro,227,1
+373,5,2026-07-28,E-mail,Suporte técnico,258,1
+374,5,2026-07-28,Telefone,Cadastro,343,1
+375,6,2026-07-28,Chat,Suporte técnico,405,1
+376,12,2026-07-28,Telefone,Financeiro,583,0
+377,10,2026-07-28,Telefone,Suporte técnico,488,1
+378,12,2026-07-28,Chat,Informações,638,1
+379,11,2026-07-28,Telefone,Financeiro,582,0
+380,12,2026-07-28,Telefone,Suporte técnico,545,0
+381,3,2026-08-01,Telefone,Cadastro,619,1
+382,2,2026-08-01,Chat,Financeiro,449,1
+383,3,2026-08-01,Chat,Financeiro,297,1
+384,3,2026-08-01,Telefone,Cadastro,583,1
+385,4,2026-08-01,Telefone,Suporte técnico,590,1
+386,1,2026-08-01,Chat,Financeiro,466,1
+387,3,2026-08-01,Chat,Informações,413,1
+388,4,2026-08-01,Chat,Informações,276,1
+389,6,2026-08-01,Chat,Financeiro,418,1
+390,6,2026-08-01,Chat,Suporte técnico,169,1
+391,8,2026-08-01,Chat,Financeiro,416,0
+392,6,2026-08-01,Chat,Financeiro,298,1
+393,8,2026-08-01,Telefone,Suporte técnico,344,1
+394,5,2026-08-01,Chat,Cadastro,379,0
+395,5,2026-08-01,E-mail,Suporte técnico,327,1
+396,12,2026-08-01,Chat,Suporte técnico,542,1
+397,9,2026-08-01,E-mail,Financeiro,531,1
+398,11,2026-08-01,Chat,Financeiro,519,1
+399,11,2026-08-01,Chat,Financeiro,662,1
+400,11,2026-08-01,Chat,Financeiro,524,1
+401,10,2026-08-01,Telefone,Suporte técnico,336,1
+402,12,2026-08-01,Telefone,Cadastro,399,1
+403,9,2026-08-01,Chat,Cadastro,568,1
+404,1,2026-08-02,Chat,Financeiro,328,1
+405,3,2026-08-02,Telefone,Financeiro,437,1
+406,3,2026-08-02,Telefone,Suporte técnico,212,1
+407,3,2026-08-02,Telefone,Financeiro,465,1
+408,3,2026-08-02,E-mail,Cadastro,409,1
+409,3,2026-08-02,Telefone,Suporte técnico,407,0
+410,2,2026-08-02,Chat,Financeiro,202,0
+411,1,2026-08-02,Telefone,Cadastro,507,1
+412,5,2026-08-02,Chat,Suporte técnico,192,1
+413,7,2026-08-02,Chat,Suporte técnico,350,1
+414,7,2026-08-02,Telefone,Suporte técnico,277,1
+415,5,2026-08-02,Telefone,Cadastro,541,1
+416,8,2026-08-02,Telefone,Suporte técnico,123,1
+417,11,2026-08-02,Telefone,Financeiro,270,0
+418,9,2026-08-02,Telefone,Cadastro,584,1
+419,12,2026-08-02,Telefone,Suporte técnico,507,1
+420,4,2026-08-03,Chat,Informações,544,1
+421,4,2026-08-03,Chat,Financeiro,416,1
+422,6,2026-08-03,Telefone,Suporte técnico,442,1
+423,7,2026-08-03,Chat,Suporte técnico,146,1
+424,7,2026-08-03,Telefone,Suporte técnico,426,1
+425,6,2026-08-03,Chat,Cadastro,352,1
+426,6,2026-08-03,Telefone,Suporte técnico,201,1
+427,7,2026-08-03,Telefone,Financeiro,307,1
+428,6,2026-08-03,Chat,Financeiro,336,1
+429,7,2026-08-03,Telefone,Suporte técnico,265,1
+430,8,2026-08-03,Telefone,Suporte técnico,518,1
+431,12,2026-08-03,Telefone,Financeiro,444,1
+432,10,2026-08-03,Chat,Informações,511,0
+433,9,2026-08-03,Chat,Cadastro,303,1
+434,11,2026-08-03,E-mail,Suporte técnico,447,0
+435,12,2026-08-03,Telefone,Suporte técnico,575,0
+436,12,2026-08-03,Chat,Financeiro,595,1
+437,11,2026-08-03,E-mail,Suporte técnico,450,1
+438,11,2026-08-03,E-mail,Informações,472,1
+439,4,2026-08-04,Chat,Financeiro,390,1
+440,3,2026-08-04,Chat,Financeiro,404,0
+441,4,2026-08-04,Telefone,Informações,406,1
+442,6,2026-08-04,Chat,Suporte técnico,187,1
+443,7,2026-08-04,Chat,Financeiro,240,1
+444,5,2026-08-04,Chat,Financeiro,288,1
+445,6,2026-08-04,Chat,Suporte técnico,315,1
+446,9,2026-08-04,Telefone,Financeiro,493,1
+447,12,2026-08-04,E-mail,Cadastro,477,1
+448,9,2026-08-04,Telefone,Informações,519,1
+449,11,2026-08-04,Chat,Cadastro,526,0
+450,9,2026-08-04,Chat,Cadastro,615,0
+451,12,2026-08-04,Chat,Suporte técnico,512,1
+452,3,2026-08-05,Telefone,Cadastro,457,1
+453,4,2026-08-05,Chat,Suporte técnico,535,1
+454,2,2026-08-05,Telefone,Suporte técnico,471,1
+455,1,2026-08-05,E-mail,Cadastro,420,0
+456,2,2026-08-05,E-mail,Financeiro,412,1
+457,5,2026-08-05,Telefone,Informações,286,1
+458,7,2026-08-05,Telefone,Financeiro,199,1
+459,7,2026-08-05,Chat,Cadastro,455,1
+460,6,2026-08-05,Telefone,Financeiro,366,1
+461,7,2026-08-05,Chat,Cadastro,202,1
+462,7,2026-08-05,Telefone,Financeiro,307,1
+463,9,2026-08-05,Telefone,Cadastro,486,0
+464,10,2026-08-05,Telefone,Cadastro,673,1
+465,11,2026-08-05,Telefone,Suporte técnico,369,1
+466,12,2026-08-05,E-mail,Suporte técnico,700,1
+467,12,2026-08-05,Chat,Financeiro,495,1
+468,3,2026-08-06,Telefone,Financeiro,411,1
+469,2,2026-08-06,Telefone,Suporte técnico,490,1
+470,3,2026-08-06,Telefone,Cadastro,427,1
+471,2,2026-08-06,Chat,Suporte técnico,450,1
+472,3,2026-08-06,Chat,Suporte técnico,390,0
+473,6,2026-08-06,E-mail,Informações,269,1
+474,8,2026-08-06,Telefone,Financeiro,523,0
+475,6,2026-08-06,Telefone,Suporte técnico,343,1
+476,10,2026-08-06,Chat,Financeiro,536,1
+477,11,2026-08-06,Chat,Financeiro,502,1
+478,11,2026-08-06,Telefone,Financeiro,533,1
+479,12,2026-08-06,Chat,Financeiro,565,0
+480,11,2026-08-06,Telefone,Financeiro,577,1
+481,3,2026-08-07,Telefone,Informações,548,1
+482,4,2026-08-07,Chat,Cadastro,524,0
+483,1,2026-08-07,Telefone,Suporte técnico,430,1
+484,3,2026-08-07,Chat,Financeiro,306,1
+485,4,2026-08-07,Telefone,Cadastro,355,1
+486,7,2026-08-07,Chat,Cadastro,230,1
+487,7,2026-08-07,Telefone,Financeiro,242,1
+488,8,2026-08-07,Chat,Suporte técnico,345,1
+489,7,2026-08-07,Telefone,Informações,236,1
+490,7,2026-08-07,E-mail,Cadastro,549,1
+491,11,2026-08-07,Chat,Financeiro,593,1
+492,12,2026-08-07,Chat,Cadastro,401,0
+493,12,2026-08-07,Chat,Suporte técnico,677,1
+494,11,2026-08-07,Chat,Financeiro,539,1
+495,9,2026-08-07,Telefone,Financeiro,633,1
+496,10,2026-08-07,Telefone,Financeiro,225,1
+497,11,2026-08-07,Telefone,Informações,588,1
+498,1,2026-08-08,Telefone,Suporte técnico,378,1
+499,4,2026-08-08,Telefone,Financeiro,451,1
+500,3,2026-08-08,Telefone,Informações,516,1
+501,5,2026-08-08,Chat,Suporte técnico,375,1
+502,5,2026-08-08,Chat,Suporte técnico,344,1
+503,7,2026-08-08,E-mail,Financeiro,366,1
+504,7,2026-08-08,Telefone,Cadastro,328,1
+505,8,2026-08-08,Chat,Financeiro,373,1
+506,7,2026-08-08,Telefone,Suporte técnico,321,1
+507,9,2026-08-08,Telefone,Suporte técnico,493,1
+508,10,2026-08-08,E-mail,Suporte técnico,431,1
+509,1,2026-08-09,Chat,Cadastro,469,1
+510,4,2026-08-09,Telefone,Financeiro,391,0
+511,1,2026-08-09,Telefone,Financeiro,520,1
+512,4,2026-08-09,Chat,Suporte técnico,546,1
+513,3,2026-08-09,E-mail,Financeiro,595,1
+514,2,2026-08-09,Chat,Cadastro,399,1
+515,1,2026-08-09,Telefone,Financeiro,299,1
+516,6,2026-08-09,Telefone,Financeiro,341,1
+517,6,2026-08-09,Telefone,Cadastro,143,1
+518,9,2026-08-09,Telefone,Cadastro,540,0
+519,11,2026-08-09,Telefone,Financeiro,636,1
+520,9,2026-08-09,Chat,Cadastro,427,1
+521,2,2026-08-10,Chat,Financeiro,609,0
+522,2,2026-08-10,Chat,Financeiro,422,0
+523,8,2026-08-10,Chat,Informações,418,0
+524,5,2026-08-10,Telefone,Informações,397,1
+525,8,2026-08-10,Telefone,Financeiro,315,1
+526,12,2026-08-10,Chat,Informações,446,1
+527,4,2026-08-11,Telefone,Cadastro,371,1
+528,2,2026-08-11,Telefone,Financeiro,519,1
+529,8,2026-08-11,Chat,Cadastro,318,1
+530,5,2026-08-11,Chat,Cadastro,255,1
+531,7,2026-08-11,Chat,Informações,462,1
+532,5,2026-08-11,Chat,Cadastro,258,1
+533,5,2026-08-11,Chat,Suporte técnico,309,1
+534,7,2026-08-11,Chat,Cadastro,425,0
+535,5,2026-08-11,Telefone,Suporte técnico,213,1
+536,6,2026-08-11,Telefone,Suporte técnico,382,1
+537,9,2026-08-11,Chat,Cadastro,583,0
+538,12,2026-08-11,Chat,Financeiro,603,1
+539,11,2026-08-11,Telefone,Suporte técnico,420,0
+540,11,2026-08-11,Chat,Cadastro,627,1
+541,12,2026-08-11,Chat,Financeiro,366,1
+542,10,2026-08-11,Chat,Cadastro,554,1
+543,3,2026-08-12,Telefone,Informações,502,1
+544,3,2026-08-12,Chat,Suporte técnico,437,1
+545,3,2026-08-12,Chat,Suporte técnico,490,0
+546,5,2026-08-12,E-mail,Financeiro,421,0
+547,5,2026-08-12,Telefone,Cadastro,433,0
+548,8,2026-08-12,Telefone,Suporte técnico,409,1
+549,5,2026-08-12,Chat,Suporte técnico,393,1
+550,7,2026-08-12,Telefone,Suporte técnico,286,1
+551,6,2026-08-12,Telefone,Cadastro,275,1
+552,9,2026-08-12,Telefone,Financeiro,458,1
+553,9,2026-08-12,Telefone,Financeiro,443,1
+554,4,2026-08-13,Chat,Cadastro,323,0
+555,3,2026-08-13,Chat,Cadastro,504,1
+556,3,2026-08-13,Telefone,Financeiro,338,1
+557,3,2026-08-13,Chat,Suporte técnico,415,1
+558,2,2026-08-13,Telefone,Suporte técnico,340,1
+559,6,2026-08-13,Telefone,Suporte técnico,494,1
+560,5,2026-08-13,Telefone,Suporte técnico,299,1
+561,7,2026-08-13,Chat,Suporte técnico,415,1
+562,5,2026-08-13,Chat,Financeiro,197,0
+563,12,2026-08-13,Chat,Suporte técnico,421,1
+564,11,2026-08-13,Telefone,Suporte técnico,489,1
+565,11,2026-08-13,Telefone,Financeiro,511,1
+566,10,2026-08-13,Chat,Financeiro,678,1
+567,11,2026-08-13,Telefone,Suporte técnico,491,1
+568,2,2026-08-14,Telefone,Informações,461,1
+569,3,2026-08-14,Chat,Financeiro,412,0
+570,1,2026-08-14,Chat,Suporte técnico,519,0
+571,1,2026-08-14,Chat,Suporte técnico,325,1
+572,4,2026-08-14,Telefone,Suporte técnico,490,1
+573,6,2026-08-14,Chat,Suporte técnico,304,1
+574,6,2026-08-14,Telefone,Suporte técnico,182,1
+575,7,2026-08-14,Telefone,Suporte técnico,352,1
+576,6,2026-08-14,Chat,Suporte técnico,274,1
+577,7,2026-08-14,E-mail,Suporte técnico,357,1
+578,8,2026-08-14,Chat,Suporte técnico,136,1
+579,12,2026-08-14,Telefone,Financeiro,524,1
+580,10,2026-08-14,Telefone,Financeiro,399,0
+581,9,2026-08-14,Telefone,Financeiro,604,1
+582,11,2026-08-14,E-mail,Financeiro,483,1
+583,9,2026-08-14,Chat,Financeiro,406,1
+584,1,2026-08-15,Telefone,Cadastro,327,1
+585,2,2026-08-15,Telefone,Financeiro,175,1
+586,3,2026-08-15,Telefone,Financeiro,468,1
+587,3,2026-08-15,Chat,Financeiro,538,0
+588,6,2026-08-15,Telefone,Suporte técnico,305,1
+589,5,2026-08-15,Telefone,Cadastro,405,1
+590,8,2026-08-15,Chat,Cadastro,331,1
+591,8,2026-08-15,Telefone,Financeiro,349,1
+592,8,2026-08-15,Chat,Cadastro,483,1
+593,8,2026-08-15,Chat,Financeiro,358,1
+594,9,2026-08-15,Telefone,Suporte técnico,723,0
+595,10,2026-08-15,Telefone,Financeiro,529,1
+596,9,2026-08-15,Chat,Financeiro,509,0
+597,9,2026-08-15,Telefone,Cadastro,549,0
+598,3,2026-08-16,Telefone,Financeiro,377,1
+599,3,2026-08-16,Chat,Financeiro,303,1
+600,5,2026-08-16,Telefone,Financeiro,353,1
+601,8,2026-08-16,Chat,Financeiro,267,1
+602,8,2026-08-16,Telefone,Cadastro,358,1
+603,6,2026-08-16,E-mail,Suporte técnico,545,1
+604,8,2026-08-16,Telefone,Cadastro,338,0
+605,7,2026-08-16,Telefone,Financeiro,233,0
+606,6,2026-08-16,Telefone,Suporte técnico,429,1
+607,12,2026-08-16,Telefone,Suporte técnico,570,1
+608,12,2026-08-16,Chat,Financeiro,477,0
+609,10,2026-08-16,Chat,Suporte técnico,552,0
+610,9,2026-08-16,Chat,Informações,550,1
+611,4,2026-08-17,Telefone,Financeiro,451,1
+612,1,2026-08-17,Telefone,Financeiro,227,0
+613,2,2026-08-17,Telefone,Financeiro,414,1
+614,4,2026-08-17,Telefone,Cadastro,285,0
+615,6,2026-08-17,Telefone,Financeiro,379,1
+616,6,2026-08-17,Telefone,Suporte técnico,332,1
+617,8,2026-08-17,Chat,Informações,469,0
+618,8,2026-08-17,Telefone,Suporte técnico,379,1
+619,7,2026-08-17,E-mail,Financeiro,324,1
+620,10,2026-08-17,Chat,Cadastro,458,1
+621,10,2026-08-17,E-mail,Informações,530,1
+622,9,2026-08-17,Chat,Suporte técnico,532,1
+623,9,2026-08-17,Telefone,Financeiro,612,1
+624,12,2026-08-17,Telefone,Financeiro,461,1
+625,12,2026-08-17,Chat,Financeiro,648,1
+626,3,2026-08-18,Chat,Financeiro,458,1
+627,1,2026-08-18,Chat,Financeiro,381,1
+628,1,2026-08-18,Chat,Financeiro,598,1
+629,4,2026-08-18,Telefone,Cadastro,461,1
+630,8,2026-08-18,Telefone,Suporte técnico,306,1
+631,7,2026-08-18,Telefone,Suporte técnico,422,1
+632,7,2026-08-18,Chat,Suporte técnico,312,1
+633,8,2026-08-18,Telefone,Informações,452,1
+634,5,2026-08-18,Telefone,Financeiro,290,1
+635,5,2026-08-18,Chat,Financeiro,542,1
+636,9,2026-08-18,Telefone,Suporte técnico,486,0
+637,10,2026-08-18,Chat,Cadastro,559,1
+638,1,2026-08-19,Telefone,Cadastro,520,0
+639,3,2026-08-19,Telefone,Financeiro,304,1
+640,4,2026-08-19,Telefone,Informações,358,1
+641,3,2026-08-19,Telefone,Financeiro,483,1
+642,8,2026-08-19,Telefone,Suporte técnico,425,1
+643,7,2026-08-19,Telefone,Cadastro,373,0
+644,8,2026-08-19,Chat,Cadastro,326,1
+645,5,2026-08-19,Chat,Suporte técnico,361,1
+646,10,2026-08-19,Telefone,Cadastro,460,1
+647,10,2026-08-19,Chat,Informações,480,1
+648,11,2026-08-19,Telefone,Cadastro,738,1
+649,1,2026-08-20,Chat,Cadastro,440,1
+650,3,2026-08-20,Telefone,Cadastro,486,1
+651,7,2026-08-20,Chat,Financeiro,371,0
+652,5,2026-08-20,E-mail,Cadastro,334,1
+653,9,2026-08-20,Telefone,Financeiro,470,1
+654,12,2026-08-20,Chat,Suporte técnico,518,1
+655,2,2026-08-21,Chat,Financeiro,455,0
+656,2,2026-08-21,Chat,Suporte técnico,360,1
+657,4,2026-08-21,Telefone,Suporte técnico,477,1
+658,4,2026-08-21,Chat,Financeiro,547,0
+659,3,2026-08-21,Chat,Financeiro,381,1
+660,2,2026-08-21,Telefone,Financeiro,269,1
+661,1,2026-08-21,Telefone,Cadastro,392,1
+662,2,2026-08-21,Chat,Cadastro,509,0
+663,3,2026-08-21,Telefone,Suporte técnico,497,1
+664,4,2026-08-21,E-mail,Suporte técnico,465,1
+665,6,2026-08-21,Telefone,Suporte técnico,394,1
+666,5,2026-08-21,E-mail,Financeiro,317,1
+667,5,2026-08-21,Telefone,Financeiro,352,1
+668,11,2026-08-21,Telefone,Suporte técnico,465,1
+669,9,2026-08-21,Telefone,Financeiro,352,1
+670,11,2026-08-21,Chat,Financeiro,481,1
+671,12,2026-08-21,Chat,Suporte técnico,506,0
+672,9,2026-08-21,Telefone,Financeiro,517,1
+673,4,2026-08-22,Chat,Suporte técnico,340,1
+674,1,2026-08-22,Telefone,Suporte técnico,386,1
+675,2,2026-08-22,Chat,Suporte técnico,353,1
+676,3,2026-08-22,Chat,Informações,525,1
+677,2,2026-08-22,Telefone,Financeiro,428,1
+678,4,2026-08-22,Telefone,Cadastro,248,1
+679,8,2026-08-22,E-mail,Cadastro,375,1
+680,7,2026-08-22,Telefone,Cadastro,84,1
+681,8,2026-08-22,Telefone,Suporte técnico,413,1
+682,7,2026-08-22,Telefone,Financeiro,336,1
+683,7,2026-08-22,Telefone,Financeiro,318,1
+684,6,2026-08-22,Telefone,Financeiro,501,1
+685,5,2026-08-22,Telefone,Suporte técnico,452,1
+686,5,2026-08-22,Chat,Financeiro,267,1
+687,12,2026-08-22,Telefone,Informações,494,0
+688,11,2026-08-22,Chat,Cadastro,513,0
+689,10,2026-08-22,Chat,Informações,509,1
+690,9,2026-08-22,Chat,Suporte técnico,458,0
+691,4,2026-08-23,Telefone,Financeiro,419,1
+692,3,2026-08-23,Chat,Suporte técnico,449,1
+693,2,2026-08-23,Chat,Financeiro,406,1
+694,1,2026-08-23,Chat,Suporte técnico,363,1
+695,1,2026-08-23,Chat,Suporte técnico,437,1
+696,3,2026-08-23,Chat,Suporte técnico,322,0
+697,1,2026-08-23,Chat,Suporte técnico,487,1
+698,4,2026-08-23,Telefone,Suporte técnico,579,0
+699,5,2026-08-23,Telefone,Suporte técnico,482,1
+700,5,2026-08-23,Chat,Financeiro,489,1
+701,6,2026-08-23,Chat,Suporte técnico,305,1
+702,6,2026-08-23,Chat,Cadastro,407,1
+703,8,2026-08-23,Telefone,Cadastro,131,1
+704,10,2026-08-23,Chat,Cadastro,517,1
+705,10,2026-08-23,Chat,Cadastro,614,1
+706,12,2026-08-23,Telefone,Financeiro,471,1
+707,10,2026-08-23,Telefone,Suporte técnico,474,1
+708,2,2026-08-24,Telefone,Financeiro,301,1
+709,3,2026-08-24,E-mail,Financeiro,563,0
+710,3,2026-08-24,Telefone,Suporte técnico,331,1
+711,1,2026-08-24,Telefone,Financeiro,393,1
+712,5,2026-08-24,E-mail,Informações,246,1
+713,8,2026-08-24,Telefone,Financeiro,165,0
+714,8,2026-08-24,Telefone,Suporte técnico,398,1
+715,7,2026-08-24,Chat,Informações,396,1
+716,5,2026-08-24,Telefone,Informações,445,1
+717,12,2026-08-24,Telefone,Financeiro,515,1
+718,11,2026-08-24,Chat,Suporte técnico,296,1
+719,11,2026-08-24,Chat,Financeiro,690,1
+720,11,2026-08-24,Telefone,Financeiro,530,0
+721,1,2026-08-25,Telefone,Cadastro,487,1
+722,3,2026-08-25,Chat,Financeiro,577,1
+723,2,2026-08-25,Telefone,Cadastro,303,1
+724,1,2026-08-25,E-mail,Cadastro,543,0
+725,3,2026-08-25,Chat,Informações,409,1
+726,1,2026-08-25,Telefone,Cadastro,454,1
+727,3,2026-08-25,Chat,Financeiro,458,1
+728,3,2026-08-25,Telefone,Informações,463,0
+729,4,2026-08-25,Telefone,Cadastro,366,1
+730,2,2026-08-25,E-mail,Cadastro,462,1
+731,8,2026-08-25,E-mail,Financeiro,323,1
+732,6,2026-08-25,Telefone,Informações,521,1
+733,6,2026-08-25,Chat,Financeiro,317,0
+734,6,2026-08-25,E-mail,Suporte técnico,98,1
+735,5,2026-08-25,Chat,Financeiro,320,1
+736,12,2026-08-25,Telefone,Cadastro,300,1
+737,4,2026-08-26,Telefone,Cadastro,465,1
+738,2,2026-08-26,Telefone,Financeiro,433,1
+739,8,2026-08-26,Telefone,Suporte técnico,467,1
+740,8,2026-08-26,Chat,Informações,270,1
+741,5,2026-08-26,Telefone,Financeiro,287,1
+742,6,2026-08-26,Telefone,Financeiro,484,1
+743,8,2026-08-26,Telefone,Financeiro,348,1
+744,8,2026-08-26,Telefone,Financeiro,361,0
+745,9,2026-08-26,Chat,Financeiro,551,1
+746,10,2026-08-26,Chat,Suporte técnico,443,1
+747,9,2026-08-26,Telefone,Informações,673,0
+748,10,2026-08-26,Telefone,Cadastro,591,1
+749,1,2026-08-27,Chat,Financeiro,455,1
+750,1,2026-08-27,Chat,Financeiro,292,1
+751,3,2026-08-27,Chat,Cadastro,511,1
+752,8,2026-08-27,Telefone,Cadastro,451,1
+753,6,2026-08-27,Telefone,Financeiro,208,1
+754,7,2026-08-27,Chat,Financeiro,373,1
+755,6,2026-08-27,Telefone,Financeiro,356,1
+756,5,2026-08-27,Telefone,Financeiro,343,1
+757,5,2026-08-27,Chat,Financeiro,692,1
+758,9,2026-08-27,Chat,Cadastro,370,1
+759,12,2026-08-27,Telefone,Financeiro,492,1
+760,11,2026-08-27,Telefone,Cadastro,375,1
+761,2,2026-08-28,Telefone,Cadastro,578,1
+762,1,2026-08-28,Telefone,Financeiro,512,1
+763,4,2026-08-28,Telefone,Cadastro,491,1
+764,4,2026-08-28,Telefone,Suporte técnico,403,1
+765,7,2026-08-28,Telefone,Informações,532,1
+766,6,2026-08-28,Telefone,Suporte técnico,425,1
+767,5,2026-08-28,Telefone,Financeiro,300,1
+768,12,2026-08-28,E-mail,Financeiro,638,1
+769,11,2026-08-28,E-mail,Suporte técnico,565,0
+770,9,2026-08-28,Chat,Informações,248,1
+771,1,2026-09-01,Telefone,Suporte técnico,452,0
+772,4,2026-09-01,Chat,Informações,439,1
+773,3,2026-09-01,Chat,Financeiro,453,0
+774,3,2026-09-01,Chat,Informações,322,1
+775,6,2026-09-01,Telefone,Cadastro,316,1
+776,5,2026-09-01,Telefone,Financeiro,399,1
+777,8,2026-09-01,Chat,Suporte técnico,365,1
+778,8,2026-09-01,Telefone,Financeiro,423,1
+779,5,2026-09-01,Telefone,Financeiro,216,1
+780,5,2026-09-01,Chat,Financeiro,585,1
+781,7,2026-09-01,Chat,Cadastro,134,1
+782,10,2026-09-01,Telefone,Suporte técnico,546,1
+783,10,2026-09-01,Telefone,Cadastro,451,1
+784,11,2026-09-01,Chat,Suporte técnico,587,1
+785,10,2026-09-01,Telefone,Suporte técnico,542,1
+786,1,2026-09-02,Telefone,Suporte técnico,525,0
+787,3,2026-09-02,Telefone,Suporte técnico,589,0
+788,3,2026-09-02,Chat,Suporte técnico,416,0
+789,4,2026-09-02,Chat,Cadastro,415,1
+790,2,2026-09-02,Telefone,Financeiro,349,1
+791,7,2026-09-02,Telefone,Suporte técnico,217,0
+792,6,2026-09-02,Telefone,Suporte técnico,300,1
+793,6,2026-09-02,Chat,Informações,299,1
+794,6,2026-09-02,E-mail,Financeiro,483,1
+795,8,2026-09-02,Telefone,Informações,427,1
+796,5,2026-09-02,Telefone,Financeiro,289,0
+797,11,2026-09-02,E-mail,Informações,490,1
+798,9,2026-09-02,Telefone,Suporte técnico,511,1
+799,11,2026-09-02,Telefone,Informações,527,1
+800,12,2026-09-02,Telefone,Financeiro,612,1
+801,1,2026-09-03,Chat,Financeiro,408,1
+802,1,2026-09-03,Chat,Suporte técnico,469,0
+803,1,2026-09-03,Chat,Financeiro,339,0
+804,3,2026-09-03,Telefone,Cadastro,257,1
+805,4,2026-09-03,Telefone,Cadastro,420,1
+806,2,2026-09-03,Telefone,Cadastro,519,1
+807,1,2026-09-03,Telefone,Cadastro,432,1
+808,7,2026-09-03,E-mail,Suporte técnico,263,1
+809,6,2026-09-03,Telefone,Cadastro,306,1
+810,7,2026-09-03,Telefone,Suporte técnico,409,1
+811,6,2026-09-03,Telefone,Informações,446,1
+812,7,2026-09-03,E-mail,Cadastro,574,1
+813,6,2026-09-03,Telefone,Financeiro,561,0
+814,11,2026-09-03,Chat,Financeiro,494,1
+815,12,2026-09-03,Chat,Financeiro,654,1
+816,10,2026-09-03,Telefone,Cadastro,660,1
+817,1,2026-09-04,Chat,Cadastro,591,0
+818,1,2026-09-04,Chat,Suporte técnico,508,1
+819,1,2026-09-04,Telefone,Financeiro,504,1
+820,1,2026-09-04,Telefone,Financeiro,471,0
+821,3,2026-09-04,Telefone,Suporte técnico,312,1
+822,2,2026-09-04,Chat,Suporte técnico,354,1
+823,2,2026-09-04,Chat,Financeiro,363,1
+824,3,2026-09-04,Telefone,Financeiro,373,1
+825,6,2026-09-04,Telefone,Suporte técnico,331,1
+826,6,2026-09-04,Chat,Cadastro,454,1
+827,7,2026-09-04,Chat,Suporte técnico,468,1
+828,7,2026-09-04,Chat,Suporte técnico,466,1
+829,6,2026-09-04,Chat,Financeiro,319,1
+830,10,2026-09-04,Telefone,Suporte técnico,520,1
+831,10,2026-09-04,Telefone,Cadastro,471,0
+832,2,2026-09-05,Chat,Financeiro,580,1
+833,3,2026-09-05,Chat,Suporte técnico,499,1
+834,4,2026-09-05,Telefone,Financeiro,285,1
+835,3,2026-09-05,Chat,Suporte técnico,242,1
+836,4,2026-09-05,Telefone,Suporte técnico,363,1
+837,6,2026-09-05,Chat,Suporte técnico,372,0
+838,5,2026-09-05,Telefone,Financeiro,373,1
+839,6,2026-09-05,Telefone,Financeiro,321,1
+840,5,2026-09-05,Chat,Informações,476,1
+841,7,2026-09-05,Telefone,Suporte técnico,317,1
+842,8,2026-09-05,E-mail,Suporte técnico,305,1
+843,12,2026-09-05,Chat,Suporte técnico,466,0
+844,9,2026-09-05,Chat,Cadastro,559,1
+845,11,2026-09-05,Chat,Financeiro,530,0
+846,11,2026-09-05,Telefone,Financeiro,584,1
+847,11,2026-09-05,Chat,Cadastro,315,1
+848,9,2026-09-05,Telefone,Financeiro,522,1
+849,12,2026-09-05,Telefone,Suporte técnico,515,0
+850,2,2026-09-06,E-mail,Informações,499,0
+851,1,2026-09-06,Chat,Suporte técnico,444,1
+852,2,2026-09-06,Chat,Financeiro,621,1
+853,3,2026-09-06,Telefone,Financeiro,375,1
+854,1,2026-09-06,Telefone,Financeiro,613,1
+855,2,2026-09-06,Chat,Cadastro,303,1
+856,8,2026-09-06,Chat,Suporte técnico,217,1
+857,7,2026-09-06,Chat,Suporte técnico,354,1
+858,7,2026-09-06,Telefone,Informações,360,1
+859,8,2026-09-06,E-mail,Suporte técnico,317,0
+860,12,2026-09-06,E-mail,Financeiro,542,1
+861,12,2026-09-06,Telefone,Financeiro,482,1
+862,7,2026-09-07,E-mail,Financeiro,350,1
+863,5,2026-09-07,Telefone,Financeiro,476,1
+864,7,2026-09-07,E-mail,Suporte técnico,393,1
+865,6,2026-09-07,Telefone,Financeiro,431,0
+866,8,2026-09-07,E-mail,Cadastro,331,1
+867,9,2026-09-07,Chat,Suporte técnico,629,1
+868,10,2026-09-07,Telefone,Cadastro,468,1
+869,12,2026-09-07,Chat,Cadastro,537,0
+870,1,2026-09-08,Chat,Financeiro,311,0
+871,3,2026-09-08,Telefone,Financeiro,369,1
+872,3,2026-09-08,Telefone,Financeiro,436,1
+873,3,2026-09-08,Telefone,Informações,510,1
+874,5,2026-09-08,Chat,Suporte técnico,351,1
+875,5,2026-09-08,Telefone,Financeiro,218,1
+876,7,2026-09-08,Telefone,Cadastro,327,1
+877,5,2026-09-08,Telefone,Financeiro,345,1
+878,7,2026-09-08,Telefone,Suporte técnico,456,1
+879,12,2026-09-08,Chat,Financeiro,467,0
+880,12,2026-09-08,Telefone,Financeiro,541,1
+881,10,2026-09-08,Telefone,Cadastro,610,1
+882,10,2026-09-08,Chat,Financeiro,463,0
+883,10,2026-09-08,Chat,Financeiro,280,1
+884,10,2026-09-08,Chat,Suporte técnico,590,0
+885,9,2026-09-08,Chat,Cadastro,740,1
+886,1,2026-09-09,Chat,Financeiro,457,1
+887,3,2026-09-09,Telefone,Financeiro,518,1
+888,2,2026-09-09,Telefone,Suporte técnico,246,0
+889,3,2026-09-09,Telefone,Suporte técnico,452,0
+890,2,2026-09-09,Telefone,Suporte técnico,526,1
+891,4,2026-09-09,Telefone,Financeiro,240,1
+892,2,2026-09-09,Chat,Financeiro,508,1
+893,3,2026-09-09,Telefone,Cadastro,640,1
+894,2,2026-09-09,Telefone,Suporte técnico,554,1
+895,5,2026-09-09,Chat,Cadastro,159,0
+896,7,2026-09-09,Telefone,Financeiro,308,1
+897,8,2026-09-09,Telefone,Financeiro,369,1
+898,6,2026-09-09,Chat,Cadastro,450,1
+899,8,2026-09-09,Telefone,Suporte técnico,379,1
+900,6,2026-09-09,Telefone,Informações,474,1
+901,6,2026-09-09,Telefone,Cadastro,356,1
+902,12,2026-09-09,Telefone,Suporte técnico,524,0
+903,11,2026-09-09,Chat,Cadastro,454,1
+904,3,2026-09-10,Chat,Suporte técnico,489,1
+905,3,2026-09-10,Telefone,Financeiro,526,1
+906,1,2026-09-10,Chat,Financeiro,532,0
+907,3,2026-09-10,Telefone,Financeiro,75,0
+908,6,2026-09-10,Chat,Cadastro,358,1
+909,7,2026-09-10,Telefone,Informações,487,1
+910,8,2026-09-10,Telefone,Suporte técnico,310,1
+911,8,2026-09-10,Telefone,Financeiro,357,1
+912,12,2026-09-10,Chat,Suporte técnico,489,1
+913,10,2026-09-10,Chat,Financeiro,482,1
+914,9,2026-09-10,Chat,Financeiro,530,1
+915,9,2026-09-10,Telefone,Financeiro,480,1
+916,1,2026-09-11,Telefone,Financeiro,195,1
+917,2,2026-09-11,Chat,Cadastro,467,1
+918,2,2026-09-11,Chat,Suporte técnico,402,0
+919,7,2026-09-11,Chat,Suporte técnico,262,1
+920,8,2026-09-11,Telefone,Financeiro,307,1
+921,6,2026-09-11,Chat,Suporte técnico,215,1
+922,6,2026-09-11,Telefone,Cadastro,383,1
+923,8,2026-09-11,Chat,Financeiro,288,1
+924,12,2026-09-11,Chat,Suporte técnico,421,1
+925,12,2026-09-11,Telefone,Cadastro,429,1
+926,9,2026-09-11,E-mail,Suporte técnico,473,1
+927,1,2026-09-12,Telefone,Cadastro,485,1
+928,2,2026-09-12,Telefone,Informações,579,1
+929,3,2026-09-12,Telefone,Suporte técnico,471,0
+930,1,2026-09-12,Chat,Cadastro,320,1
+931,6,2026-09-12,Telefone,Cadastro,608,1
+932,5,2026-09-12,Telefone,Suporte técnico,389,1
+933,7,2026-09-12,Telefone,Informações,451,1
+934,6,2026-09-12,Chat,Informações,416,1
+935,8,2026-09-12,Telefone,Suporte técnico,424,1
+936,5,2026-09-12,Chat,Financeiro,256,1
+937,11,2026-09-12,Telefone,Suporte técnico,510,0
+938,10,2026-09-12,E-mail,Cadastro,532,1
+939,12,2026-09-12,Chat,Financeiro,481,0
+940,4,2026-09-13,E-mail,Financeiro,309,1
+941,6,2026-09-13,Chat,Financeiro,433,1
+942,8,2026-09-13,Chat,Suporte técnico,360,1
+943,8,2026-09-13,Chat,Suporte técnico,337,1
+944,11,2026-09-13,Telefone,Cadastro,559,1
+945,11,2026-09-13,Telefone,Financeiro,637,1
+946,4,2026-09-14,Telefone,Financeiro,367,1
+947,3,2026-09-14,Chat,Financeiro,420,1
+948,3,2026-09-14,Chat,Cadastro,373,1
+949,4,2026-09-14,Chat,Suporte técnico,428,0
+950,3,2026-09-14,Chat,Suporte técnico,303,1
+951,3,2026-09-14,Chat,Informações,456,1
+952,3,2026-09-14,Chat,Suporte técnico,380,1
+953,1,2026-09-14,E-mail,Cadastro,382,1
+954,8,2026-09-14,E-mail,Informações,374,1
+955,7,2026-09-14,E-mail,Financeiro,319,1
+956,7,2026-09-14,Chat,Informações,441,0
+957,6,2026-09-14,Telefone,Informações,373,1
+958,7,2026-09-14,E-mail,Informações,552,1
+959,5,2026-09-14,Telefone,Suporte técnico,263,0
+960,6,2026-09-14,Telefone,Financeiro,368,1
+961,8,2026-09-14,Telefone,Cadastro,386,1
+962,12,2026-09-14,Chat,Suporte técnico,408,1
+963,10,2026-09-14,Chat,Financeiro,386,0
+964,10,2026-09-14,Chat,Financeiro,427,0
+965,10,2026-09-14,Chat,Financeiro,508,0
+966,12,2026-09-14,Chat,Suporte técnico,395,1
+967,11,2026-09-14,Telefone,Financeiro,455,1
+968,2,2026-09-15,Chat,Cadastro,293,1
+969,1,2026-09-15,Chat,Informações,472,1
+970,6,2026-09-15,Chat,Informações,463,1
+971,7,2026-09-15,Telefone,Financeiro,396,1
+972,7,2026-09-15,Telefone,Financeiro,360,0
+973,8,2026-09-15,E-mail,Cadastro,279,1
+974,7,2026-09-15,Telefone,Suporte técnico,548,1
+975,8,2026-09-15,Chat,Financeiro,237,1
+976,8,2026-09-15,E-mail,Suporte técnico,386,1
+977,8,2026-09-15,Telefone,Financeiro,335,1
+978,10,2026-09-15,Telefone,Cadastro,546,1
+979,12,2026-09-15,Chat,Financeiro,392,1
+980,2,2026-09-16,Telefone,Cadastro,520,1
+981,2,2026-09-16,Telefone,Suporte técnico,380,1
+982,1,2026-09-16,Telefone,Suporte técnico,378,1
+983,1,2026-09-16,Chat,Financeiro,498,0
+984,8,2026-09-16,Telefone,Financeiro,375,1
+985,7,2026-09-16,Telefone,Suporte técnico,342,1
+986,5,2026-09-16,Chat,Cadastro,294,1
+987,5,2026-09-16,Chat,Suporte técnico,488,1
+988,11,2026-09-16,Chat,Cadastro,337,1
+989,12,2026-09-16,Telefone,Suporte técnico,498,1
+990,11,2026-09-16,Chat,Financeiro,498,1
+991,10,2026-09-16,Telefone,Financeiro,430,1
+992,10,2026-09-16,Chat,Financeiro,440,1
+993,11,2026-09-16,Telefone,Suporte técnico,484,0
+994,1,2026-09-17,Telefone,Cadastro,339,1
+995,2,2026-09-17,Telefone,Financeiro,360,1
+996,3,2026-09-17,Chat,Financeiro,491,1
+997,3,2026-09-17,Chat,Financeiro,615,1
+998,1,2026-09-17,Chat,Informações,418,1
+999,3,2026-09-17,Telefone,Suporte técnico,363,1
+1000,6,2026-09-17,Chat,Suporte técnico,403,0
+1001,7,2026-09-17,Telefone,Financeiro,415,1
+1002,7,2026-09-17,Telefone,Suporte técnico,314,1
+1003,12,2026-09-17,Telefone,Informações,310,1
+1004,12,2026-09-17,Telefone,Suporte técnico,317,1
+1005,11,2026-09-17,E-mail,Informações,456,1
+1006,10,2026-09-17,Telefone,Suporte técnico,530,1
+1007,9,2026-09-17,Chat,Cadastro,475,1
+1008,9,2026-09-17,Telefone,Financeiro,599,1
+1009,12,2026-09-17,Telefone,Financeiro,699,0
+1010,11,2026-09-17,Chat,Suporte técnico,666,1
+1011,11,2026-09-17,Telefone,Informações,620,1
+1012,2,2026-09-18,Telefone,Financeiro,324,1
+1013,3,2026-09-18,Telefone,Financeiro,404,1
+1014,1,2026-09-18,Chat,Suporte técnico,227,1
+1015,2,2026-09-18,Telefone,Financeiro,402,1
+1016,6,2026-09-18,Chat,Informações,297,1
+1017,8,2026-09-18,Chat,Financeiro,306,1
+1018,8,2026-09-18,Chat,Suporte técnico,134,1
+1019,11,2026-09-18,Telefone,Financeiro,738,1
+1020,11,2026-09-18,Telefone,Financeiro,459,1
+1021,10,2026-09-18,Chat,Informações,659,0
+1022,4,2026-09-19,Telefone,Cadastro,305,0
+1023,1,2026-09-19,Chat,Suporte técnico,362,1
+1024,2,2026-09-19,Chat,Financeiro,488,1
+1025,3,2026-09-19,Chat,Suporte técnico,436,1
+1026,4,2026-09-19,Telefone,Suporte técnico,362,0
+1027,3,2026-09-19,Chat,Financeiro,442,1
+1028,4,2026-09-19,Telefone,Suporte técnico,488,0
+1029,6,2026-09-19,Telefone,Suporte técnico,285,1
+1030,5,2026-09-19,Telefone,Cadastro,293,1
+1031,5,2026-09-19,Chat,Financeiro,207,1
+1032,7,2026-09-19,Telefone,Informações,324,1
+1033,5,2026-09-19,Chat,Suporte técnico,264,1
+1034,7,2026-09-19,Telefone,Cadastro,310,1
+1035,5,2026-09-19,Telefone,Financeiro,322,1
+1036,12,2026-09-19,E-mail,Cadastro,628,1
+1037,9,2026-09-19,Chat,Suporte técnico,349,1
+1038,10,2026-09-19,Telefone,Financeiro,443,1
+1039,12,2026-09-19,Telefone,Financeiro,495,1
+1040,10,2026-09-19,Chat,Cadastro,454,1
+1041,9,2026-09-19,Telefone,Financeiro,483,0
+1042,10,2026-09-19,E-mail,Cadastro,414,1
+1043,3,2026-09-20,Telefone,Suporte técnico,336,1
+1044,4,2026-09-20,Telefone,Suporte técnico,453,1
+1045,2,2026-09-20,Chat,Financeiro,502,1
+1046,3,2026-09-20,Telefone,Financeiro,447,1
+1047,3,2026-09-20,Telefone,Financeiro,306,1
+1048,3,2026-09-20,Telefone,Suporte técnico,374,1
+1049,3,2026-09-20,Chat,Suporte técnico,352,1
+1050,7,2026-09-20,Telefone,Informações,375,1
+1051,8,2026-09-20,Chat,Financeiro,344,0
+1052,5,2026-09-20,Chat,Financeiro,356,1
+1053,5,2026-09-20,Chat,Financeiro,474,1
+1054,8,2026-09-20,Telefone,Financeiro,293,1
+1055,9,2026-09-20,Chat,Financeiro,413,1
+1056,12,2026-09-20,Chat,Suporte técnico,476,1
+1057,9,2026-09-20,Chat,Financeiro,397,1
+1058,9,2026-09-20,Chat,Financeiro,535,1
+1059,9,2026-09-20,Telefone,Suporte técnico,574,0
+1060,4,2026-09-21,Telefone,Suporte técnico,448,0
+1061,2,2026-09-21,Telefone,Financeiro,223,0
+1062,1,2026-09-21,Telefone,Cadastro,261,1
+1063,6,2026-09-21,Chat,Financeiro,330,1
+1064,7,2026-09-21,Chat,Financeiro,582,1
+1065,8,2026-09-21,Telefone,Suporte técnico,286,1
+1066,10,2026-09-21,Chat,Financeiro,502,1
+1067,12,2026-09-21,Chat,Cadastro,536,1
+1068,10,2026-09-21,Telefone,Financeiro,495,0
+1069,12,2026-09-21,Chat,Financeiro,533,0
+1070,2,2026-09-22,Telefone,Cadastro,461,1
+1071,3,2026-09-22,Chat,Financeiro,457,1
+1072,4,2026-09-22,Telefone,Cadastro,421,0
+1073,4,2026-09-22,Telefone,Cadastro,406,1
+1074,3,2026-09-22,Chat,Financeiro,345,1
+1075,2,2026-09-22,E-mail,Financeiro,328,1
+1076,6,2026-09-22,Telefone,Suporte técnico,377,1
+1077,8,2026-09-22,E-mail,Cadastro,490,1
+1078,7,2026-09-22,Chat,Financeiro,356,1
+1079,5,2026-09-22,Telefone,Suporte técnico,354,1
+1080,7,2026-09-22,Chat,Suporte técnico,372,1
+1081,5,2026-09-22,Telefone,Informações,383,1
+1082,8,2026-09-22,Telefone,Suporte técnico,314,1
+1083,8,2026-09-22,E-mail,Suporte técnico,364,1
+1084,10,2026-09-22,E-mail,Financeiro,456,0
+1085,9,2026-09-22,Telefone,Financeiro,508,1
+1086,10,2026-09-22,Telefone,Cadastro,358,0
+1087,10,2026-09-22,Telefone,Financeiro,514,1
+1088,3,2026-09-23,Telefone,Cadastro,399,0
+1089,6,2026-09-23,Chat,Cadastro,478,1
+1090,6,2026-09-23,Chat,Financeiro,370,1
+1091,5,2026-09-23,Chat,Financeiro,326,1
+1092,7,2026-09-23,Telefone,Suporte técnico,309,0
+1093,6,2026-09-23,E-mail,Cadastro,508,1
+1094,7,2026-09-23,Telefone,Financeiro,252,1
+1095,5,2026-09-23,Telefone,Financeiro,371,1
+1096,10,2026-09-23,Telefone,Suporte técnico,438,1
+1097,11,2026-09-23,Chat,Suporte técnico,740,1
+1098,12,2026-09-23,Telefone,Informações,402,1
+1099,12,2026-09-23,Chat,Financeiro,578,0
+1100,12,2026-09-23,Chat,Financeiro,465,1
+1101,3,2026-09-24,Chat,Financeiro,416,1
+1102,4,2026-09-24,Chat,Suporte técnico,384,1
+1103,2,2026-09-24,Chat,Cadastro,396,1
+1104,1,2026-09-24,E-mail,Financeiro,402,1
+1105,2,2026-09-24,Chat,Suporte técnico,376,0
+1106,6,2026-09-24,Telefone,Financeiro,317,1
+1107,6,2026-09-24,Telefone,Cadastro,237,1
+1108,8,2026-09-24,E-mail,Financeiro,394,1
+1109,5,2026-09-24,Chat,Suporte técnico,160,1
+1110,8,2026-09-24,Chat,Cadastro,304,1
+1111,9,2026-09-24,Chat,Suporte técnico,558,1
+1112,10,2026-09-24,Chat,Financeiro,441,0
+1113,2,2026-09-25,Chat,Financeiro,544,1
+1114,4,2026-09-25,Telefone,Informações,407,0
+1115,3,2026-09-25,E-mail,Financeiro,439,1
+1116,3,2026-09-25,Telefone,Suporte técnico,495,0
+1117,3,2026-09-25,Telefone,Suporte técnico,342,1
+1118,4,2026-09-25,E-mail,Informações,449,0
+1119,5,2026-09-25,Telefone,Cadastro,371,1
+1120,5,2026-09-25,Telefone,Financeiro,283,1
+1121,7,2026-09-25,Telefone,Financeiro,250,1
+1122,9,2026-09-25,Telefone,Financeiro,462,1
+1123,9,2026-09-25,Telefone,Suporte técnico,516,1
+1124,11,2026-09-25,Telefone,Financeiro,689,1
+1125,10,2026-09-25,Telefone,Financeiro,471,1
+1126,10,2026-09-25,Telefone,Financeiro,480,0
+1127,9,2026-09-25,Chat,Cadastro,528,1
+1128,9,2026-09-25,E-mail,Financeiro,560,0
+1129,11,2026-09-25,Chat,Cadastro,731,1
+1130,2,2026-09-26,Telefone,Cadastro,506,0
+1131,2,2026-09-26,Telefone,Cadastro,334,1
+1132,1,2026-09-26,Chat,Informações,393,1
+1133,3,2026-09-26,Telefone,Suporte técnico,579,1
+1134,5,2026-09-26,E-mail,Financeiro,381,1
+1135,5,2026-09-26,Telefone,Financeiro,278,1
+1136,7,2026-09-26,Telefone,Financeiro,262,1
+1137,7,2026-09-26,Chat,Suporte técnico,496,0
+1138,6,2026-09-26,Telefone,Financeiro,334,1
+1139,9,2026-09-26,Chat,Informações,489,1
+1140,11,2026-09-26,Telefone,Suporte técnico,480,0
+1141,12,2026-09-26,Telefone,Suporte técnico,500,1
+1142,9,2026-09-26,E-mail,Suporte técnico,418,1
+1143,10,2026-09-26,Telefone,Financeiro,469,0
+1144,9,2026-09-26,E-mail,Financeiro,416,1
+1145,9,2026-09-26,Telefone,Suporte técnico,301,1
+1146,2,2026-09-27,Chat,Cadastro,333,1
+1147,1,2026-09-27,Chat,Cadastro,404,1
+1148,2,2026-09-27,E-mail,Suporte técnico,560,1
+1149,5,2026-09-27,Chat,Financeiro,350,1
+1150,5,2026-09-27,Telefone,Financeiro,393,0
+1151,8,2026-09-27,Telefone,Suporte técnico,372,1
+1152,8,2026-09-27,Telefone,Financeiro,374,0
+1153,7,2026-09-27,Telefone,Informações,334,1
+1154,6,2026-09-27,Telefone,Financeiro,232,1
+1155,6,2026-09-27,Chat,Suporte técnico,484,1
+1156,10,2026-09-27,E-mail,Suporte técnico,391,0
+1157,9,2026-09-27,Telefone,Suporte técnico,559,0
+1158,10,2026-09-27,Telefone,Financeiro,381,1
+1159,3,2026-09-28,Chat,Suporte técnico,479,1
+1160,4,2026-09-28,Telefone,Informações,510,1
+1161,3,2026-09-28,Telefone,Financeiro,492,1
+1162,2,2026-09-28,E-mail,Cadastro,396,1
+1163,7,2026-09-28,Telefone,Suporte técnico,358,1
+1164,5,2026-09-28,Telefone,Cadastro,335,1
+1165,6,2026-09-28,Telefone,Suporte técnico,560,1
+1166,5,2026-09-28,Chat,Financeiro,230,1
+1167,8,2026-09-28,Telefone,Financeiro,298,0
+1168,10,2026-09-28,Telefone,Financeiro,594,1
+1169,9,2026-09-28,Telefone,Financeiro,584,1
+1170,9,2026-09-28,Telefone,Informações,453,1
+1171,3,2026-10-01,E-mail,Suporte técnico,342,1
+1172,1,2026-10-01,Telefone,Financeiro,389,1
+1173,4,2026-10-01,Telefone,Suporte técnico,389,1
+1174,3,2026-10-01,Chat,Cadastro,517,1
+1175,5,2026-10-01,Telefone,Financeiro,374,1
+1176,7,2026-10-01,Telefone,Financeiro,322,1
+1177,8,2026-10-01,E-mail,Financeiro,557,1
+1178,6,2026-10-01,Chat,Financeiro,343,1
+1179,12,2026-10-01,Chat,Financeiro,498,1
+1180,10,2026-10-01,Chat,Informações,251,1
+1181,9,2026-10-01,Chat,Suporte técnico,514,1
+1182,10,2026-10-01,Chat,Suporte técnico,348,1
+1183,10,2026-10-01,E-mail,Financeiro,638,1
+1184,11,2026-10-01,Telefone,Cadastro,464,0
+1185,4,2026-10-02,Chat,Cadastro,403,0
+1186,2,2026-10-02,Telefone,Suporte técnico,308,1
+1187,1,2026-10-02,Chat,Financeiro,372,0
+1188,8,2026-10-02,Telefone,Financeiro,455,1
+1189,8,2026-10-02,Telefone,Cadastro,367,0
+1190,8,2026-10-02,Chat,Cadastro,615,1
+1191,5,2026-10-02,Chat,Financeiro,310,1
+1192,8,2026-10-02,Chat,Financeiro,351,0
+1193,7,2026-10-02,Telefone,Cadastro,315,0
+1194,6,2026-10-02,E-mail,Suporte técnico,387,1
+1195,6,2026-10-02,Chat,Cadastro,469,1
+1196,5,2026-10-02,Telefone,Financeiro,364,1
+1197,10,2026-10-02,Telefone,Financeiro,596,1
+1198,4,2026-10-03,E-mail,Suporte técnico,391,1
+1199,1,2026-10-03,Telefone,Suporte técnico,489,1
+1200,2,2026-10-03,Telefone,Suporte técnico,387,1
+1201,4,2026-10-03,Chat,Financeiro,576,0
+1202,4,2026-10-03,Chat,Suporte técnico,560,0
+1203,4,2026-10-03,Chat,Suporte técnico,492,1
+1204,4,2026-10-03,Chat,Financeiro,368,1
+1205,2,2026-10-03,Chat,Financeiro,441,1
+1206,7,2026-10-03,Chat,Financeiro,235,1
+1207,7,2026-10-03,Chat,Cadastro,238,1
+1208,7,2026-10-03,Telefone,Financeiro,319,1
+1209,6,2026-10-03,Telefone,Cadastro,519,1
+1210,6,2026-10-03,Chat,Financeiro,240,1
+1211,7,2026-10-03,Telefone,Suporte técnico,300,1
+1212,8,2026-10-03,Chat,Financeiro,282,0
+1213,10,2026-10-03,Chat,Financeiro,639,1
+1214,10,2026-10-03,Chat,Suporte técnico,737,1
+1215,11,2026-10-03,Chat,Informações,390,1
+1216,2,2026-10-04,Chat,Suporte técnico,460,0
+1217,3,2026-10-04,Telefone,Financeiro,594,1
+1218,4,2026-10-04,Chat,Suporte técnico,499,1
+1219,3,2026-10-04,Telefone,Suporte técnico,518,1
+1220,2,2026-10-04,Chat,Cadastro,617,1
+1221,3,2026-10-04,E-mail,Financeiro,324,1
+1222,1,2026-10-04,Telefone,Cadastro,338,0
+1223,3,2026-10-04,Chat,Financeiro,468,1
+1224,2,2026-10-04,Chat,Suporte técnico,425,0
+1225,4,2026-10-04,Chat,Cadastro,411,1
+1226,2,2026-10-04,Telefone,Suporte técnico,522,1
+1227,1,2026-10-04,Telefone,Financeiro,333,1
+1228,5,2026-10-04,Telefone,Suporte técnico,296,1
+1229,5,2026-10-04,Chat,Cadastro,252,1
+1230,6,2026-10-04,Telefone,Suporte técnico,419,1
+1231,6,2026-10-04,Telefone,Financeiro,533,1
+1232,5,2026-10-04,Telefone,Financeiro,416,1
+1233,7,2026-10-04,Telefone,Financeiro,198,1
+1234,7,2026-10-04,Telefone,Suporte técnico,395,1
+1235,5,2026-10-04,Telefone,Suporte técnico,272,1
+1236,9,2026-10-04,Chat,Suporte técnico,470,1
+1237,9,2026-10-04,Chat,Cadastro,589,1
+1238,11,2026-10-04,Telefone,Financeiro,482,0
+1239,1,2026-10-05,Telefone,Suporte técnico,454,1
+1240,4,2026-10-05,Telefone,Financeiro,454,1
+1241,4,2026-10-05,Telefone,Financeiro,326,1
+1242,3,2026-10-05,E-mail,Suporte técnico,485,1
+1243,4,2026-10-05,E-mail,Financeiro,324,1
+1244,1,2026-10-05,Chat,Financeiro,524,1
+1245,7,2026-10-05,Telefone,Cadastro,272,1
+1246,6,2026-10-05,Telefone,Financeiro,463,0
+1247,12,2026-10-05,Chat,Financeiro,437,1
+1248,10,2026-10-05,Telefone,Financeiro,372,1
+1249,10,2026-10-05,Chat,Informações,522,0
+1250,10,2026-10-05,Telefone,Suporte técnico,470,0
+1251,4,2026-10-06,Telefone,Financeiro,509,1
+1252,4,2026-10-06,Telefone,Suporte técnico,407,0
+1253,3,2026-10-06,Chat,Cadastro,491,1
+1254,1,2026-10-06,E-mail,Informações,412,1
+1255,2,2026-10-06,Chat,Financeiro,376,1
+1256,8,2026-10-06,Telefone,Cadastro,455,1
+1257,8,2026-10-06,Telefone,Informações,235,1
+1258,11,2026-10-06,Telefone,Suporte técnico,554,1
+1259,10,2026-10-06,Chat,Financeiro,528,0
+1260,11,2026-10-06,Telefone,Suporte técnico,540,1
+1261,11,2026-10-06,Telefone,Cadastro,513,0
+1262,10,2026-10-06,Chat,Financeiro,507,1
+1263,9,2026-10-06,Telefone,Cadastro,496,0
+1264,9,2026-10-06,Chat,Suporte técnico,573,1
+1265,3,2026-10-07,Chat,Suporte técnico,481,1
+1266,1,2026-10-07,Chat,Financeiro,385,1
+1267,2,2026-10-07,Telefone,Cadastro,413,1
+1268,1,2026-10-07,Telefone,Suporte técnico,211,1
+1269,5,2026-10-07,Chat,Informações,193,1
+1270,5,2026-10-07,Chat,Cadastro,411,1
+1271,7,2026-10-07,Chat,Informações,451,1
+1272,8,2026-10-07,Telefone,Financeiro,507,1
+1273,10,2026-10-07,Telefone,Suporte técnico,605,1
+1274,10,2026-10-07,Telefone,Suporte técnico,650,1
+1275,11,2026-10-07,Telefone,Informações,362,0
+1276,10,2026-10-07,E-mail,Financeiro,588,0
+1277,3,2026-10-08,Telefone,Suporte técnico,361,1
+1278,1,2026-10-08,Telefone,Financeiro,511,1
+1279,3,2026-10-08,Chat,Financeiro,368,0
+1280,1,2026-10-08,Chat,Informações,423,1
+1281,1,2026-10-08,Telefone,Suporte técnico,411,1
+1282,2,2026-10-08,Telefone,Cadastro,393,1
+1283,5,2026-10-08,Chat,Cadastro,327,1
+1284,6,2026-10-08,Chat,Financeiro,399,1
+1285,7,2026-10-08,Telefone,Financeiro,554,1
+1286,7,2026-10-08,Telefone,Financeiro,424,1
+1287,6,2026-10-08,E-mail,Suporte técnico,424,0
+1288,5,2026-10-08,Chat,Financeiro,388,1
+1289,8,2026-10-08,E-mail,Financeiro,268,1
+1290,8,2026-10-08,Telefone,Informações,143,0
+1291,6,2026-10-08,Chat,Suporte técnico,448,0
+1292,9,2026-10-08,Chat,Suporte técnico,359,1
+1293,11,2026-10-08,E-mail,Financeiro,573,0
+1294,10,2026-10-08,Chat,Suporte técnico,644,1
+1295,9,2026-10-08,Chat,Financeiro,466,1
+1296,12,2026-10-08,Telefone,Financeiro,386,1
+1297,3,2026-10-09,Telefone,Suporte técnico,430,1
+1298,2,2026-10-09,Telefone,Financeiro,452,1
+1299,4,2026-10-09,Telefone,Financeiro,495,1
+1300,4,2026-10-09,Chat,Cadastro,497,1
+1301,5,2026-10-09,Chat,Suporte técnico,331,1
+1302,7,2026-10-09,E-mail,Cadastro,450,1
+1303,5,2026-10-09,Chat,Suporte técnico,563,1
+1304,6,2026-10-09,Telefone,Financeiro,375,1
+1305,8,2026-10-09,Telefone,Suporte técnico,274,1
+1306,5,2026-10-09,Telefone,Financeiro,463,1
+1307,5,2026-10-09,Telefone,Financeiro,432,1
+1308,12,2026-10-09,Chat,Suporte técnico,501,1
+1309,11,2026-10-09,Chat,Suporte técnico,510,1
+1310,1,2026-10-10,Telefone,Financeiro,269,1
+1311,1,2026-10-10,Telefone,Suporte técnico,480,1
+1312,4,2026-10-10,Chat,Cadastro,386,1
+1313,2,2026-10-10,Telefone,Suporte técnico,364,1
+1314,6,2026-10-10,Chat,Financeiro,364,1
+1315,5,2026-10-10,Telefone,Financeiro,366,1
+1316,7,2026-10-10,Chat,Financeiro,320,1
+1317,8,2026-10-10,Chat,Informações,282,1
+1318,8,2026-10-10,Chat,Suporte técnico,388,1
+1319,6,2026-10-10,Chat,Financeiro,469,1
+1320,6,2026-10-10,Chat,Suporte técnico,550,1
+1321,5,2026-10-10,Telefone,Suporte técnico,462,0
+1322,6,2026-10-10,Telefone,Financeiro,416,1
+1323,7,2026-10-10,Telefone,Suporte técnico,154,1
+1324,5,2026-10-10,Telefone,Suporte técnico,291,1
+1325,6,2026-10-10,E-mail,Cadastro,293,1
+1326,9,2026-10-10,Telefone,Cadastro,496,1
+1327,11,2026-10-10,E-mail,Cadastro,469,1
+1328,9,2026-10-10,Chat,Financeiro,652,1
+1329,12,2026-10-10,Telefone,Cadastro,462,1
+1330,12,2026-10-10,Chat,Financeiro,675,1
+1331,9,2026-10-10,Chat,Suporte técnico,522,1
+1332,9,2026-10-10,Telefone,Financeiro,524,1
+1333,9,2026-10-10,Telefone,Suporte técnico,673,1
+1334,1,2026-10-11,Telefone,Informações,474,1
+1335,1,2026-10-11,Telefone,Suporte técnico,454,0
+1336,5,2026-10-11,Telefone,Financeiro,83,1
+1337,5,2026-10-11,Telefone,Suporte técnico,390,1
+1338,8,2026-10-11,Telefone,Financeiro,426,1
+1339,10,2026-10-11,Telefone,Suporte técnico,240,1
+1340,12,2026-10-11,Telefone,Financeiro,514,0
+1341,11,2026-10-11,Chat,Cadastro,569,0
+1342,10,2026-10-11,Chat,Suporte técnico,317,1
+1343,3,2026-10-12,Telefone,Suporte técnico,598,1
+1344,1,2026-10-12,Chat,Financeiro,358,1
+1345,3,2026-10-12,Telefone,Suporte técnico,303,1
+1346,7,2026-10-12,E-mail,Cadastro,313,1
+1347,8,2026-10-12,Telefone,Informações,336,1
+1348,5,2026-10-12,Chat,Suporte técnico,473,1
+1349,11,2026-10-12,Telefone,Suporte técnico,626,1
+1350,12,2026-10-12,Telefone,Cadastro,516,1
+1351,10,2026-10-12,Chat,Cadastro,512,1
+1352,9,2026-10-12,Chat,Financeiro,443,1
+1353,2,2026-10-13,Telefone,Financeiro,266,1
+1354,2,2026-10-13,Chat,Cadastro,307,0
+1355,6,2026-10-13,Telefone,Financeiro,336,1
+1356,7,2026-10-13,Telefone,Financeiro,440,1
+1357,5,2026-10-13,Chat,Financeiro,241,1
+1358,7,2026-10-13,E-mail,Suporte técnico,406,1
+1359,11,2026-10-13,Telefone,Suporte técnico,576,0
+1360,11,2026-10-13,Chat,Financeiro,593,0
+1361,12,2026-10-13,Chat,Cadastro,563,1
+1362,3,2026-10-14,Telefone,Financeiro,494,0
+1363,2,2026-10-14,Chat,Informações,453,1
+1364,2,2026-10-14,Telefone,Financeiro,332,1
+1365,6,2026-10-14,Telefone,Cadastro,357,1
+1366,7,2026-10-14,Telefone,Cadastro,381,1
+1367,6,2026-10-14,Chat,Financeiro,364,1
+1368,6,2026-10-14,Chat,Financeiro,416,1
+1369,6,2026-10-14,Telefone,Informações,435,1
+1370,11,2026-10-14,Telefone,Suporte técnico,411,1
+1371,10,2026-10-14,Telefone,Cadastro,446,1
+1372,4,2026-10-15,Telefone,Financeiro,491,1
+1373,3,2026-10-15,Telefone,Informações,411,1
+1374,3,2026-10-15,E-mail,Cadastro,560,0
+1375,6,2026-10-15,Chat,Financeiro,410,1
+1376,5,2026-10-15,Chat,Financeiro,326,1
+1377,5,2026-10-15,Telefone,Financeiro,158,0
+1378,6,2026-10-15,Chat,Informações,198,1
+1379,7,2026-10-15,Chat,Financeiro,463,1
+1380,5,2026-10-15,Telefone,Cadastro,408,1
+1381,6,2026-10-15,Chat,Suporte técnico,309,0
+1382,8,2026-10-15,Chat,Suporte técnico,279,1
+1383,6,2026-10-15,E-mail,Cadastro,425,0
+1384,10,2026-10-15,Telefone,Financeiro,586,1
+1385,11,2026-10-15,Telefone,Cadastro,714,0
+1386,10,2026-10-15,E-mail,Cadastro,656,1
+1387,4,2026-10-16,E-mail,Suporte técnico,384,1
+1388,2,2026-10-16,Chat,Financeiro,742,0
+1389,3,2026-10-16,Telefone,Suporte técnico,459,1
+1390,6,2026-10-16,Chat,Cadastro,232,0
+1391,6,2026-10-16,Telefone,Cadastro,187,1
+1392,7,2026-10-16,Telefone,Suporte técnico,426,1
+1393,10,2026-10-16,Telefone,Financeiro,442,1
+1394,10,2026-10-16,Chat,Financeiro,378,1
+1395,11,2026-10-16,Telefone,Financeiro,481,1
+1396,10,2026-10-16,Chat,Financeiro,622,0
+1397,12,2026-10-16,Telefone,Financeiro,699,0
+1398,10,2026-10-16,Telefone,Suporte técnico,564,1
+1399,4,2026-10-17,Telefone,Financeiro,538,1
+1400,4,2026-10-17,Chat,Financeiro,499,0
+1401,2,2026-10-17,Telefone,Suporte técnico,619,1
+1402,3,2026-10-17,Chat,Suporte técnico,569,1
+1403,2,2026-10-17,Chat,Cadastro,233,1
+1404,4,2026-10-17,Telefone,Financeiro,354,1
+1405,4,2026-10-17,Chat,Financeiro,498,1
+1406,4,2026-10-17,Chat,Cadastro,293,1
+1407,6,2026-10-17,Chat,Suporte técnico,280,1
+1408,5,2026-10-17,Chat,Financeiro,333,1
+1409,8,2026-10-17,Chat,Cadastro,348,0
+1410,6,2026-10-17,Chat,Suporte técnico,457,1
+1411,8,2026-10-17,Chat,Financeiro,299,1
+1412,11,2026-10-17,Chat,Financeiro,520,1
+1413,9,2026-10-17,Chat,Financeiro,491,1
+1414,11,2026-10-17,Chat,Suporte técnico,415,0
+1415,1,2026-10-18,Telefone,Financeiro,392,1
+1416,3,2026-10-18,Telefone,Informações,297,1
+1417,3,2026-10-18,Telefone,Cadastro,477,1
+1418,7,2026-10-18,Telefone,Informações,377,1
+1419,5,2026-10-18,Telefone,Financeiro,229,0
+1420,6,2026-10-18,Chat,Informações,267,1
+1421,6,2026-10-18,Telefone,Suporte técnico,528,1
+1422,6,2026-10-18,Chat,Financeiro,467,0
+1423,9,2026-10-18,Telefone,Informações,515,1
+1424,11,2026-10-18,Chat,Suporte técnico,469,0
+1425,11,2026-10-18,Telefone,Financeiro,663,0
+1426,10,2026-10-18,Telefone,Financeiro,509,1
+1427,2,2026-10-19,Chat,Informações,570,0
+1428,1,2026-10-19,E-mail,Suporte técnico,460,0
+1429,3,2026-10-19,E-mail,Financeiro,431,1
+1430,5,2026-10-19,E-mail,Cadastro,471,0
+1431,5,2026-10-19,Telefone,Informações,228,1
+1432,7,2026-10-19,Telefone,Suporte técnico,434,0
+1433,8,2026-10-19,Telefone,Financeiro,317,1
+1434,6,2026-10-19,Chat,Informações,335,1
+1435,8,2026-10-19,Telefone,Informações,327,1
+1436,9,2026-10-19,Chat,Financeiro,566,0
+1437,12,2026-10-19,Telefone,Financeiro,612,1
+1438,12,2026-10-19,Telefone,Financeiro,536,0
+1439,1,2026-10-20,Telefone,Suporte técnico,346,0
+1440,2,2026-10-20,Chat,Financeiro,427,1
+1441,5,2026-10-20,Telefone,Suporte técnico,528,0
+1442,8,2026-10-20,Telefone,Financeiro,261,1
+1443,7,2026-10-20,Chat,Financeiro,539,1
+1444,5,2026-10-20,E-mail,Cadastro,274,1
+1445,8,2026-10-20,Telefone,Informações,354,0
+1446,8,2026-10-20,Chat,Cadastro,583,1
+1447,6,2026-10-20,Telefone,Informações,369,1
+1448,11,2026-10-20,Telefone,Financeiro,406,1
+1449,2,2026-10-21,Telefone,Financeiro,413,1
+1450,4,2026-10-21,Chat,Informações,314,1
+1451,1,2026-10-21,Chat,Financeiro,259,0
+1452,4,2026-10-21,Chat,Suporte técnico,274,1
+1453,4,2026-10-21,Chat,Financeiro,450,1
+1454,1,2026-10-21,Chat,Financeiro,528,1
+1455,4,2026-10-21,Telefone,Suporte técnico,449,1
+1456,2,2026-10-21,Telefone,Informações,510,1
+1457,7,2026-10-21,E-mail,Cadastro,280,1
+1458,10,2026-10-21,Telefone,Financeiro,562,1
+1459,11,2026-10-21,Telefone,Suporte técnico,711,1
+1460,11,2026-10-21,Telefone,Financeiro,604,0
+1461,9,2026-10-21,Telefone,Financeiro,585,1
+1462,12,2026-10-21,Chat,Informações,467,1
+1463,11,2026-10-21,Chat,Suporte técnico,511,1
+1464,12,2026-10-21,E-mail,Financeiro,819,1
+1465,4,2026-10-22,Telefone,Financeiro,356,1
+1466,4,2026-10-22,Chat,Financeiro,424,1
+1467,2,2026-10-22,Chat,Financeiro,379,1
+1468,1,2026-10-22,Telefone,Financeiro,475,1
+1469,3,2026-10-22,Chat,Informações,503,1
+1470,4,2026-10-22,Telefone,Cadastro,373,1
+1471,4,2026-10-22,Telefone,Cadastro,303,0
+1472,2,2026-10-22,Chat,Cadastro,463,1
+1473,4,2026-10-22,Chat,Financeiro,493,1
+1474,6,2026-10-22,Chat,Financeiro,186,1
+1475,8,2026-10-22,Chat,Financeiro,439,1
+1476,9,2026-10-22,Chat,Financeiro,423,1
+1477,11,2026-10-22,Telefone,Cadastro,634,0
+1478,11,2026-10-22,Chat,Financeiro,492,1
+1479,11,2026-10-22,Chat,Suporte técnico,542,1
+1480,9,2026-10-22,Telefone,Financeiro,585,1
+1481,11,2026-10-22,Telefone,Cadastro,414,1
+1482,12,2026-10-22,Chat,Cadastro,667,1
+1483,3,2026-10-23,Chat,Financeiro,306,1
+1484,2,2026-10-23,Chat,Informações,290,0
+1485,4,2026-10-23,Telefone,Informações,264,1
+1486,8,2026-10-23,Telefone,Cadastro,525,1
+1487,6,2026-10-23,Telefone,Suporte técnico,294,1
+1488,12,2026-10-23,Telefone,Financeiro,640,0
+1489,12,2026-10-23,Telefone,Financeiro,352,1
+1490,11,2026-10-23,Chat,Suporte técnico,510,1
+1491,3,2026-10-24,Telefone,Suporte técnico,387,1
+1492,4,2026-10-24,Chat,Cadastro,384,0
+1493,4,2026-10-24,E-mail,Suporte técnico,691,1
+1494,4,2026-10-24,E-mail,Informações,310,1
+1495,2,2026-10-24,Telefone,Financeiro,309,1
+1496,7,2026-10-24,E-mail,Suporte técnico,332,1
+1497,7,2026-10-24,Telefone,Cadastro,374,1
+1498,6,2026-10-24,Chat,Suporte técnico,513,1
+1499,6,2026-10-24,Telefone,Cadastro,479,0
+1500,7,2026-10-24,Chat,Cadastro,228,1
+1501,7,2026-10-24,Chat,Financeiro,369,1
+1502,8,2026-10-24,Chat,Cadastro,354,1
+1503,6,2026-10-24,Chat,Suporte técnico,185,1
+1504,10,2026-10-24,Chat,Suporte técnico,490,1
+1505,11,2026-10-24,Telefone,Informações,383,1
+1506,2,2026-10-25,Telefone,Informações,378,1
+1507,4,2026-10-25,Telefone,Financeiro,494,1
+1508,3,2026-10-25,Telefone,Financeiro,447,1
+1509,2,2026-10-25,Chat,Suporte técnico,633,1
+1510,4,2026-10-25,Telefone,Financeiro,525,1
+1511,2,2026-10-25,Chat,Informações,462,1
+1512,8,2026-10-25,Chat,Financeiro,236,1
+1513,5,2026-10-25,Telefone,Cadastro,279,1
+1514,8,2026-10-25,Chat,Suporte técnico,209,1
+1515,5,2026-10-25,Chat,Financeiro,336,1
+1516,6,2026-10-25,Chat,Financeiro,372,1
+1517,7,2026-10-25,Telefone,Informações,505,1
+1518,8,2026-10-25,Telefone,Informações,458,1
+1519,5,2026-10-25,E-mail,Cadastro,275,0
+1520,6,2026-10-25,Chat,Informações,236,1
+1521,9,2026-10-25,Chat,Financeiro,393,1
+1522,11,2026-10-25,Telefone,Financeiro,561,1
+1523,9,2026-10-25,Telefone,Informações,560,0
+1524,10,2026-10-25,Chat,Suporte técnico,562,1
+1525,9,2026-10-25,Telefone,Financeiro,392,1
+1526,11,2026-10-25,Telefone,Informações,373,1
+1527,9,2026-10-25,Chat,Informações,479,1
+1528,1,2026-10-26,Chat,Financeiro,398,0
+1529,2,2026-10-26,Telefone,Suporte técnico,322,0
+1530,1,2026-10-26,Chat,Financeiro,647,0
+1531,2,2026-10-26,Chat,Cadastro,624,1
+1532,5,2026-10-26,E-mail,Cadastro,371,1
+1533,7,2026-10-26,Telefone,Suporte técnico,328,1
+1534,8,2026-10-26,Chat,Suporte técnico,339,1
+1535,8,2026-10-26,Chat,Suporte técnico,333,1
+1536,7,2026-10-26,E-mail,Suporte técnico,309,1
+1537,5,2026-10-26,Telefone,Informações,261,1
+1538,12,2026-10-26,Chat,Informações,383,0
+1539,12,2026-10-26,Chat,Suporte técnico,554,1
+1540,10,2026-10-26,Telefone,Suporte técnico,325,1
+1541,12,2026-10-26,Telefone,Cadastro,365,1
+1542,9,2026-10-26,Telefone,Cadastro,540,1
+1543,12,2026-10-26,E-mail,Financeiro,362,0
+1544,9,2026-10-26,Telefone,Financeiro,544,0
+1545,12,2026-10-26,Chat,Financeiro,458,1
+1546,12,2026-10-26,Chat,Financeiro,336,1
+1547,1,2026-10-27,Telefone,Financeiro,363,1
+1548,4,2026-10-27,Telefone,Cadastro,444,1
+1549,3,2026-10-27,Chat,Suporte técnico,377,1
+1550,2,2026-10-27,Chat,Financeiro,471,1
+1551,4,2026-10-27,Telefone,Informações,336,1
+1552,8,2026-10-27,Chat,Cadastro,267,1
+1553,8,2026-10-27,Telefone,Informações,203,1
+1554,5,2026-10-27,Chat,Cadastro,372,1
+1555,6,2026-10-27,Chat,Cadastro,242,1
+1556,6,2026-10-27,Chat,Informações,252,1
+1557,6,2026-10-27,Chat,Suporte técnico,305,1
+1558,6,2026-10-27,Telefone,Suporte técnico,487,0
+1559,9,2026-10-27,Chat,Suporte técnico,415,0
+1560,9,2026-10-27,Chat,Informações,475,1
+1561,10,2026-10-27,Telefone,Financeiro,463,1
+1562,12,2026-10-27,Telefone,Informações,357,1
+1563,10,2026-10-27,Telefone,Financeiro,407,1
+1564,1,2026-10-28,Chat,Financeiro,529,0
+1565,3,2026-10-28,Telefone,Financeiro,348,0
+1566,3,2026-10-28,Chat,Financeiro,495,1
+1567,4,2026-10-28,Chat,Financeiro,541,1
+1568,2,2026-10-28,Chat,Suporte técnico,449,1
+1569,4,2026-10-28,Chat,Cadastro,355,1
+1570,1,2026-10-28,Chat,Suporte técnico,481,1
+1571,7,2026-10-28,Chat,Cadastro,566,1
+1572,7,2026-10-28,E-mail,Cadastro,523,1
+1573,7,2026-10-28,Telefone,Cadastro,191,1
+1574,7,2026-10-28,Chat,Financeiro,247,0
+1575,5,2026-10-28,Telefone,Financeiro,345,1
+1576,8,2026-10-28,Telefone,Financeiro,432,1
+1577,11,2026-10-28,Chat,Cadastro,415,0
+1578,9,2026-10-28,Telefone,Cadastro,508,1
+1579,12,2026-10-28,E-mail,Financeiro,480,0
+1580,11,2026-10-28,Chat,Suporte técnico,497,1
+1581,3,2026-11-01,Chat,Suporte técnico,285,1
+1582,1,2026-11-01,Chat,Financeiro,405,0
+1583,3,2026-11-01,Chat,Suporte técnico,462,1
+1584,8,2026-11-01,Telefone,Informações,368,1
+1585,8,2026-11-01,Telefone,Suporte técnico,388,1
+1586,6,2026-11-01,Chat,Suporte técnico,440,1
+1587,5,2026-11-01,Chat,Suporte técnico,426,0
+1588,5,2026-11-01,Telefone,Cadastro,491,1
+1589,7,2026-11-01,Telefone,Financeiro,455,1
+1590,12,2026-11-01,Telefone,Cadastro,516,0
+1591,11,2026-11-01,Chat,Financeiro,434,0
+1592,4,2026-11-02,Telefone,Suporte técnico,282,1
+1593,3,2026-11-02,Chat,Financeiro,370,1
+1594,4,2026-11-02,Chat,Cadastro,375,1
+1595,1,2026-11-02,Telefone,Informações,208,1
+1596,8,2026-11-02,Chat,Financeiro,408,1
+1597,7,2026-11-02,Telefone,Suporte técnico,488,1
+1598,6,2026-11-02,Chat,Financeiro,190,1
+1599,6,2026-11-02,Telefone,Suporte técnico,502,1
+1600,6,2026-11-02,E-mail,Informações,258,1
+1601,8,2026-11-02,Telefone,Cadastro,295,1
+1602,10,2026-11-02,Chat,Suporte técnico,535,1
+1603,12,2026-11-02,Chat,Informações,445,1
+1604,12,2026-11-02,E-mail,Financeiro,524,1
+1605,11,2026-11-02,Telefone,Financeiro,719,1
+1606,11,2026-11-02,Telefone,Financeiro,486,1
+1607,3,2026-11-03,Telefone,Suporte técnico,380,0
+1608,1,2026-11-03,Chat,Cadastro,214,1
+1609,2,2026-11-03,Telefone,Suporte técnico,390,1
+1610,1,2026-11-03,E-mail,Suporte técnico,408,1
+1611,1,2026-11-03,Telefone,Financeiro,494,1
+1612,2,2026-11-03,Chat,Informações,317,1
+1613,8,2026-11-03,Telefone,Suporte técnico,264,1
+1614,6,2026-11-03,Chat,Cadastro,572,1
+1615,8,2026-11-03,Telefone,Cadastro,242,0
+1616,12,2026-11-03,E-mail,Financeiro,403,1
+1617,9,2026-11-03,Telefone,Suporte técnico,498,0
+1618,11,2026-11-03,Telefone,Cadastro,553,0
+1619,11,2026-11-03,Telefone,Financeiro,630,1
+1620,3,2026-11-04,E-mail,Suporte técnico,464,1
+1621,4,2026-11-04,Chat,Suporte técnico,462,1
+1622,4,2026-11-04,Chat,Cadastro,311,0
+1623,4,2026-11-04,Telefone,Cadastro,523,1
+1624,3,2026-11-04,Chat,Suporte técnico,307,1
+1625,2,2026-11-04,Chat,Financeiro,404,1
+1626,4,2026-11-04,Telefone,Financeiro,407,1
+1627,4,2026-11-04,E-mail,Financeiro,574,1
+1628,1,2026-11-04,Telefone,Financeiro,510,1
+1629,3,2026-11-04,Chat,Financeiro,294,1
+1630,1,2026-11-04,Chat,Suporte técnico,295,1
+1631,4,2026-11-04,Telefone,Financeiro,438,1
+1632,1,2026-11-04,E-mail,Financeiro,348,0
+1633,3,2026-11-04,Telefone,Suporte técnico,476,0
+1634,7,2026-11-04,Telefone,Cadastro,379,1
+1635,5,2026-11-04,Chat,Cadastro,286,0
+1636,5,2026-11-04,Telefone,Suporte técnico,232,1
+1637,8,2026-11-04,Telefone,Financeiro,571,1
+1638,12,2026-11-04,Telefone,Financeiro,568,1
+1639,11,2026-11-04,Chat,Financeiro,515,1
+1640,9,2026-11-04,E-mail,Cadastro,478,0
+1641,9,2026-11-04,Telefone,Suporte técnico,538,1
+1642,11,2026-11-04,Chat,Financeiro,415,1
+1643,4,2026-11-05,Chat,Cadastro,398,1
+1644,3,2026-11-05,E-mail,Suporte técnico,301,1
+1645,7,2026-11-05,Telefone,Informações,499,1
+1646,5,2026-11-05,Chat,Cadastro,216,1
+1647,11,2026-11-05,E-mail,Financeiro,578,1
+1648,10,2026-11-05,Chat,Suporte técnico,619,1
+1649,11,2026-11-05,Telefone,Cadastro,547,1
+1650,10,2026-11-05,Chat,Suporte técnico,400,1
+1651,12,2026-11-05,Chat,Cadastro,563,1
+1652,11,2026-11-05,Chat,Financeiro,469,1
+1653,10,2026-11-05,Telefone,Cadastro,597,0
+1654,12,2026-11-05,Telefone,Cadastro,611,1
+1655,1,2026-11-06,Telefone,Suporte técnico,230,1
+1656,2,2026-11-06,Chat,Financeiro,400,1
+1657,2,2026-11-06,Telefone,Suporte técnico,380,1
+1658,5,2026-11-06,E-mail,Informações,378,1
+1659,8,2026-11-06,Telefone,Financeiro,419,1
+1660,7,2026-11-06,Telefone,Suporte técnico,392,1
+1661,5,2026-11-06,Chat,Cadastro,394,1
+1662,6,2026-11-06,Chat,Suporte técnico,482,1
+1663,7,2026-11-06,Chat,Financeiro,321,1
+1664,5,2026-11-06,Chat,Financeiro,229,1
+1665,6,2026-11-06,Chat,Suporte técnico,437,1
+1666,11,2026-11-06,Chat,Informações,522,1
+1667,12,2026-11-06,Telefone,Suporte técnico,517,1
+1668,12,2026-11-06,Telefone,Suporte técnico,571,1
+1669,11,2026-11-06,Telefone,Informações,563,1
+1670,11,2026-11-06,Chat,Financeiro,359,1
+1671,12,2026-11-06,Telefone,Suporte técnico,531,1
+1672,1,2026-11-07,Chat,Financeiro,315,1
+1673,4,2026-11-07,E-mail,Financeiro,443,1
+1674,4,2026-11-07,Chat,Financeiro,356,0
+1675,3,2026-11-07,Telefone,Financeiro,379,0
+1676,1,2026-11-07,Telefone,Financeiro,562,1
+1677,1,2026-11-07,Telefone,Cadastro,389,1
+1678,1,2026-11-07,Telefone,Suporte técnico,433,1
+1679,4,2026-11-07,Telefone,Financeiro,305,1
+1680,7,2026-11-07,Chat,Suporte técnico,270,1
+1681,5,2026-11-07,Chat,Cadastro,393,1
+1682,7,2026-11-07,Telefone,Financeiro,362,1
+1683,8,2026-11-07,Telefone,Suporte técnico,437,1
+1684,5,2026-11-07,Chat,Suporte técnico,225,1
+1685,8,2026-11-07,Chat,Informações,475,1
+1686,7,2026-11-07,Telefone,Informações,415,1
+1687,9,2026-11-07,Telefone,Financeiro,610,1
+1688,12,2026-11-07,Telefone,Suporte técnico,576,1
+1689,9,2026-11-07,Telefone,Financeiro,656,1
+1690,2,2026-11-08,Chat,Cadastro,425,1
+1691,4,2026-11-08,Chat,Financeiro,503,1
+1692,1,2026-11-08,Telefone,Cadastro,287,1
+1693,6,2026-11-08,Telefone,Financeiro,384,1
+1694,6,2026-11-08,Telefone,Suporte técnico,185,1
+1695,5,2026-11-08,Chat,Suporte técnico,338,1
+1696,8,2026-11-08,Telefone,Cadastro,339,1
+1697,6,2026-11-08,Telefone,Financeiro,460,1
+1698,5,2026-11-08,Telefone,Financeiro,345,1
+1699,11,2026-11-08,Chat,Suporte técnico,476,0
+1700,11,2026-11-08,Chat,Suporte técnico,525,0
+1701,11,2026-11-08,Chat,Financeiro,369,0
+1702,11,2026-11-08,Telefone,Suporte técnico,649,0
+1703,12,2026-11-08,Chat,Financeiro,491,1
+1704,10,2026-11-08,Telefone,Financeiro,600,1
+1705,8,2026-11-09,E-mail,Suporte técnico,322,1
+1706,6,2026-11-09,Chat,Suporte técnico,468,1
+1707,6,2026-11-09,Telefone,Cadastro,329,1
+1708,8,2026-11-09,Chat,Suporte técnico,461,1
+1709,6,2026-11-09,Chat,Cadastro,461,1
+1710,5,2026-11-09,Chat,Informações,473,1
+1711,8,2026-11-09,Telefone,Financeiro,385,1
+1712,5,2026-11-09,Chat,Cadastro,338,1
+1713,6,2026-11-09,Chat,Suporte técnico,287,1
+1714,4,2026-11-10,Chat,Suporte técnico,297,1
+1715,4,2026-11-10,Telefone,Suporte técnico,441,1
+1716,1,2026-11-10,Telefone,Suporte técnico,232,0
+1717,2,2026-11-10,Chat,Suporte técnico,285,1
+1718,5,2026-11-10,Telefone,Cadastro,364,1
+1719,6,2026-11-10,Telefone,Cadastro,185,1
+1720,6,2026-11-10,Telefone,Financeiro,456,0
+1721,8,2026-11-10,Telefone,Suporte técnico,299,1
+1722,5,2026-11-10,Telefone,Cadastro,347,1
+1723,8,2026-11-10,Telefone,Financeiro,314,1
+1724,6,2026-11-10,Chat,Cadastro,422,1
+1725,5,2026-11-10,Chat,Informações,259,1
+1726,10,2026-11-10,Chat,Suporte técnico,580,1
+1727,12,2026-11-10,Chat,Suporte técnico,564,1
+1728,10,2026-11-10,Chat,Suporte técnico,619,0
+1729,10,2026-11-10,Telefone,Suporte técnico,519,1
+1730,3,2026-11-11,Chat,Cadastro,554,1
+1731,4,2026-11-11,Chat,Suporte técnico,590,1
+1732,3,2026-11-11,E-mail,Suporte técnico,338,1
+1733,1,2026-11-11,Telefone,Suporte técnico,290,1
+1734,3,2026-11-11,Telefone,Cadastro,470,0
+1735,4,2026-11-11,Chat,Cadastro,418,1
+1736,8,2026-11-11,Telefone,Cadastro,284,1
+1737,8,2026-11-11,Chat,Financeiro,219,0
+1738,6,2026-11-11,Telefone,Suporte técnico,432,1
+1739,7,2026-11-11,Chat,Informações,343,1
+1740,5,2026-11-11,Chat,Suporte técnico,560,1
+1741,12,2026-11-11,Telefone,Informações,217,0
+1742,10,2026-11-11,Telefone,Suporte técnico,366,1
+1743,12,2026-11-11,Telefone,Suporte técnico,446,1
+1744,10,2026-11-11,Telefone,Financeiro,494,0
+1745,10,2026-11-11,Chat,Financeiro,631,1
+1746,9,2026-11-11,E-mail,Cadastro,374,1
+1747,3,2026-11-12,Telefone,Cadastro,503,0
+1748,1,2026-11-12,Chat,Financeiro,458,1
+1749,4,2026-11-12,Chat,Suporte técnico,455,1
+1750,4,2026-11-12,Telefone,Financeiro,366,0
+1751,5,2026-11-12,Telefone,Financeiro,285,1
+1752,5,2026-11-12,Telefone,Suporte técnico,504,1
+1753,6,2026-11-12,E-mail,Financeiro,527,1
+1754,5,2026-11-12,Telefone,Financeiro,432,0
+1755,5,2026-11-12,Chat,Suporte técnico,379,1
+1756,10,2026-11-12,Chat,Financeiro,508,1
+1757,11,2026-11-12,E-mail,Financeiro,546,0
+1758,10,2026-11-12,Chat,Cadastro,413,1
+1759,3,2026-11-13,Telefone,Financeiro,432,0
+1760,4,2026-11-13,Telefone,Financeiro,452,1
+1761,4,2026-11-13,Telefone,Financeiro,209,1
+1762,3,2026-11-13,Chat,Suporte técnico,515,0
+1763,6,2026-11-13,Telefone,Suporte técnico,406,1
+1764,8,2026-11-13,Telefone,Informações,383,1
+1765,6,2026-11-13,Chat,Suporte técnico,432,1
+1766,7,2026-11-13,Chat,Cadastro,253,1
+1767,5,2026-11-13,Telefone,Suporte técnico,355,1
+1768,6,2026-11-13,Chat,Suporte técnico,472,1
+1769,8,2026-11-13,Telefone,Suporte técnico,351,1
+1770,6,2026-11-13,Telefone,Cadastro,153,1
+1771,10,2026-11-13,Telefone,Cadastro,477,0
+1772,11,2026-11-13,Chat,Cadastro,361,1
+1773,4,2026-11-14,Telefone,Informações,241,0
+1774,4,2026-11-14,Telefone,Suporte técnico,285,1
+1775,2,2026-11-14,Chat,Financeiro,495,1
+1776,1,2026-11-14,Chat,Financeiro,385,1
+1777,2,2026-11-14,Chat,Suporte técnico,388,1
+1778,5,2026-11-14,Chat,Cadastro,317,1
+1779,7,2026-11-14,Telefone,Suporte técnico,304,1
+1780,5,2026-11-14,Telefone,Cadastro,374,1
+1781,8,2026-11-14,Chat,Cadastro,358,1
+1782,5,2026-11-14,Telefone,Suporte técnico,192,1
+1783,7,2026-11-14,E-mail,Suporte técnico,323,1
+1784,9,2026-11-14,Telefone,Suporte técnico,520,0
+1785,12,2026-11-14,Chat,Suporte técnico,340,1
+1786,12,2026-11-14,Chat,Cadastro,481,0
+1787,9,2026-11-14,Chat,Cadastro,272,1
+1788,12,2026-11-14,Chat,Financeiro,363,1
+1789,1,2026-11-15,Telefone,Financeiro,391,1
+1790,4,2026-11-15,Telefone,Financeiro,527,1
+1791,2,2026-11-15,Telefone,Financeiro,441,1
+1792,4,2026-11-15,Chat,Cadastro,459,1
+1793,2,2026-11-15,Telefone,Financeiro,389,1
+1794,5,2026-11-15,E-mail,Suporte técnico,371,1
+1795,5,2026-11-15,Chat,Suporte técnico,281,1
+1796,5,2026-11-15,Telefone,Suporte técnico,310,1
+1797,5,2026-11-15,E-mail,Financeiro,325,1
+1798,5,2026-11-15,Telefone,Financeiro,347,1
+1799,7,2026-11-15,Telefone,Financeiro,530,1
+1800,9,2026-11-15,Telefone,Financeiro,508,1
+1801,11,2026-11-15,Chat,Financeiro,572,0
+1802,9,2026-11-15,Chat,Financeiro,547,1
+1803,4,2026-11-16,Chat,Suporte técnico,346,1
+1804,4,2026-11-16,Chat,Financeiro,604,1
+1805,1,2026-11-16,E-mail,Financeiro,481,1
+1806,1,2026-11-16,Telefone,Financeiro,393,1
+1807,3,2026-11-16,Chat,Financeiro,403,1
+1808,3,2026-11-16,Chat,Financeiro,508,1
+1809,4,2026-11-16,Chat,Financeiro,409,1
+1810,4,2026-11-16,Telefone,Cadastro,456,1
+1811,6,2026-11-16,E-mail,Informações,502,0
+1812,6,2026-11-16,Telefone,Suporte técnico,226,1
+1813,5,2026-11-16,Telefone,Cadastro,301,1
+1814,7,2026-11-16,Telefone,Suporte técnico,296,1
+1815,6,2026-11-16,Telefone,Informações,417,1
+1816,5,2026-11-16,Chat,Suporte técnico,336,1
+1817,6,2026-11-16,Telefone,Suporte técnico,506,1
+1818,6,2026-11-16,Telefone,Financeiro,233,1
+1819,5,2026-11-16,E-mail,Financeiro,340,1
+1820,5,2026-11-16,Chat,Cadastro,245,1
+1821,7,2026-11-16,Chat,Financeiro,319,1
+1822,5,2026-11-16,Chat,Financeiro,504,1
+1823,11,2026-11-16,Chat,Financeiro,467,1
+1824,10,2026-11-16,Telefone,Financeiro,502,1
+1825,9,2026-11-16,Chat,Suporte técnico,473,0
+1826,9,2026-11-16,Chat,Suporte técnico,449,1
+1827,9,2026-11-16,Telefone,Financeiro,549,1
+1828,12,2026-11-16,Telefone,Suporte técnico,572,0
+1829,10,2026-11-16,Telefone,Suporte técnico,491,1
+1830,3,2026-11-17,Chat,Suporte técnico,243,1
+1831,1,2026-11-17,E-mail,Financeiro,371,1
+1832,7,2026-11-17,Telefone,Suporte técnico,478,1
+1833,8,2026-11-17,Chat,Suporte técnico,450,1
+1834,7,2026-11-17,E-mail,Financeiro,307,1
+1835,7,2026-11-17,Telefone,Suporte técnico,349,1
+1836,7,2026-11-17,Telefone,Financeiro,299,1
+1837,10,2026-11-17,Telefone,Financeiro,435,1
+1838,3,2026-11-18,Chat,Cadastro,294,1
+1839,2,2026-11-18,Telefone,Cadastro,443,1
+1840,2,2026-11-18,E-mail,Suporte técnico,379,1
+1841,4,2026-11-18,Chat,Suporte técnico,382,1
+1842,2,2026-11-18,Telefone,Financeiro,349,1
+1843,3,2026-11-18,Chat,Cadastro,552,0
+1844,6,2026-11-18,Chat,Financeiro,264,1
+1845,5,2026-11-18,Chat,Financeiro,287,0
+1846,8,2026-11-18,Telefone,Cadastro,417,1
+1847,6,2026-11-18,Chat,Financeiro,433,1
+1848,8,2026-11-18,Chat,Financeiro,350,1
+1849,7,2026-11-18,Telefone,Suporte técnico,497,1
+1850,5,2026-11-18,Telefone,Suporte técnico,332,1
+1851,7,2026-11-18,E-mail,Informações,351,1
+1852,10,2026-11-18,Telefone,Suporte técnico,552,1
+1853,9,2026-11-18,Telefone,Financeiro,381,1
+1854,11,2026-11-18,Telefone,Financeiro,495,1
+1855,9,2026-11-18,Chat,Informações,553,1
+1856,2,2026-11-19,Telefone,Cadastro,248,1
+1857,1,2026-11-19,Telefone,Cadastro,559,1
+1858,2,2026-11-19,Telefone,Suporte técnico,543,1
+1859,1,2026-11-19,Telefone,Cadastro,414,1
+1860,4,2026-11-19,Telefone,Financeiro,304,1
+1861,6,2026-11-19,Telefone,Financeiro,260,1
+1862,5,2026-11-19,Telefone,Financeiro,350,1
+1863,5,2026-11-19,Chat,Informações,192,0
+1864,7,2026-11-19,Telefone,Cadastro,389,1
+1865,5,2026-11-19,Chat,Financeiro,457,1
+1866,5,2026-11-19,Telefone,Suporte técnico,190,1
+1867,12,2026-11-19,E-mail,Financeiro,493,1
+1868,10,2026-11-19,Telefone,Cadastro,496,1
+1869,11,2026-11-19,Chat,Financeiro,501,1
+1870,12,2026-11-19,Chat,Financeiro,659,1
+1871,10,2026-11-19,Chat,Suporte técnico,583,0
+1872,3,2026-11-20,Chat,Cadastro,173,0
+1873,2,2026-11-20,E-mail,Informações,473,1
+1874,2,2026-11-20,Chat,Suporte técnico,279,1
+1875,1,2026-11-20,Telefone,Financeiro,439,1
+1876,3,2026-11-20,Telefone,Financeiro,435,1
+1877,1,2026-11-20,Telefone,Cadastro,575,1
+1878,6,2026-11-20,Telefone,Cadastro,436,1
+1879,7,2026-11-20,Chat,Cadastro,247,1
+1880,6,2026-11-20,Telefone,Financeiro,505,1
+1881,10,2026-11-20,Chat,Cadastro,439,0
+1882,10,2026-11-20,Telefone,Informações,358,0
+1883,10,2026-11-20,Telefone,Informações,461,1
+1884,12,2026-11-20,Chat,Financeiro,344,1
+1885,3,2026-11-21,Chat,Financeiro,602,1
+1886,1,2026-11-21,E-mail,Suporte técnico,469,1
+1887,3,2026-11-21,Chat,Suporte técnico,503,1
+1888,8,2026-11-21,Chat,Suporte técnico,399,1
+1889,8,2026-11-21,Telefone,Financeiro,361,0
+1890,7,2026-11-21,Telefone,Cadastro,503,1
+1891,10,2026-11-21,Telefone,Cadastro,498,1
+1892,9,2026-11-21,Chat,Financeiro,583,1
+1893,12,2026-11-21,Chat,Cadastro,566,0
+1894,12,2026-11-21,Chat,Suporte técnico,444,1
+1895,2,2026-11-22,Chat,Informações,547,1
+1896,2,2026-11-22,E-mail,Financeiro,292,0
+1897,1,2026-11-22,Telefone,Suporte técnico,637,0
+1898,1,2026-11-22,Telefone,Cadastro,384,1
+1899,3,2026-11-22,Chat,Cadastro,290,1
+1900,6,2026-11-22,Chat,Suporte técnico,367,1
+1901,5,2026-11-22,Chat,Cadastro,351,1
+1902,5,2026-11-22,Telefone,Informações,458,1
+1903,11,2026-11-22,Chat,Suporte técnico,450,0
+1904,9,2026-11-22,Telefone,Financeiro,439,1
+1905,2,2026-11-23,Chat,Suporte técnico,338,1
+1906,4,2026-11-23,Chat,Cadastro,560,1
+1907,4,2026-11-23,Telefone,Financeiro,359,1
+1908,6,2026-11-23,Telefone,Cadastro,288,1
+1909,8,2026-11-23,Telefone,Financeiro,442,1
+1910,8,2026-11-23,Telefone,Financeiro,640,1
+1911,6,2026-11-23,Telefone,Cadastro,285,1
+1912,5,2026-11-23,Chat,Suporte técnico,489,0
+1913,7,2026-11-23,Chat,Financeiro,260,1
+1914,10,2026-11-23,Chat,Suporte técnico,472,1
+1915,12,2026-11-23,Telefone,Suporte técnico,449,1
+1916,12,2026-11-23,Chat,Financeiro,586,0
+1917,9,2026-11-23,Chat,Financeiro,362,1
+1918,4,2026-11-24,Telefone,Financeiro,464,1
+1919,2,2026-11-24,Chat,Financeiro,389,1
+1920,2,2026-11-24,Telefone,Financeiro,313,0
+1921,2,2026-11-24,Chat,Suporte técnico,280,1
+1922,4,2026-11-24,Telefone,Financeiro,673,1
+1923,6,2026-11-24,Chat,Suporte técnico,299,1
+1924,7,2026-11-24,Chat,Cadastro,289,1
+1925,11,2026-11-24,Telefone,Cadastro,673,1
+1926,10,2026-11-24,Telefone,Cadastro,407,1
+1927,1,2026-11-25,Chat,Financeiro,289,1
+1928,2,2026-11-25,E-mail,Financeiro,434,1
+1929,4,2026-11-25,Chat,Suporte técnico,484,1
+1930,1,2026-11-25,Chat,Suporte técnico,468,1
+1931,2,2026-11-25,Chat,Suporte técnico,460,1
+1932,8,2026-11-25,Chat,Suporte técnico,140,1
+1933,7,2026-11-25,Telefone,Cadastro,480,1
+1934,5,2026-11-25,Chat,Suporte técnico,413,1
+1935,7,2026-11-25,Telefone,Suporte técnico,330,1
+1936,5,2026-11-25,Chat,Financeiro,493,1
+1937,7,2026-11-25,Telefone,Suporte técnico,551,1
+1938,8,2026-11-25,E-mail,Financeiro,396,0
+1939,7,2026-11-25,Telefone,Financeiro,341,1
+1940,11,2026-11-25,Telefone,Cadastro,520,1
+1941,12,2026-11-25,Chat,Cadastro,555,1
+1942,9,2026-11-25,Telefone,Financeiro,461,0
+1943,11,2026-11-25,Chat,Financeiro,517,1
+1944,11,2026-11-25,Chat,Suporte técnico,546,1
+1945,3,2026-11-26,Telefone,Suporte técnico,349,1
+1946,3,2026-11-26,Telefone,Financeiro,369,0
+1947,3,2026-11-26,Telefone,Suporte técnico,496,1
+1948,1,2026-11-26,Telefone,Financeiro,430,0
+1949,1,2026-11-26,Chat,Financeiro,296,1
+1950,3,2026-11-26,Telefone,Suporte técnico,273,1
+1951,2,2026-11-26,E-mail,Suporte técnico,383,1
+1952,8,2026-11-26,Telefone,Cadastro,129,1
+1953,8,2026-11-26,Telefone,Financeiro,105,1
+1954,8,2026-11-26,Telefone,Financeiro,510,1
+1955,5,2026-11-26,Telefone,Financeiro,447,1
+1956,7,2026-11-26,Chat,Informações,324,1
+1957,10,2026-11-26,Chat,Cadastro,366,1
+1958,10,2026-11-26,Chat,Financeiro,548,0
+1959,12,2026-11-26,Chat,Financeiro,641,1
+1960,12,2026-11-26,Chat,Suporte técnico,578,0
+1961,11,2026-11-26,Chat,Suporte técnico,476,0
+1962,10,2026-11-26,Chat,Informações,572,1
+1963,1,2026-11-27,Chat,Informações,486,1
+1964,2,2026-11-27,Chat,Financeiro,488,1
+1965,8,2026-11-27,Telefone,Financeiro,367,1
+1966,7,2026-11-27,Telefone,Cadastro,220,1
+1967,6,2026-11-27,Chat,Cadastro,316,1
+1968,5,2026-11-27,Telefone,Financeiro,287,0
+1969,12,2026-11-27,Telefone,Suporte técnico,449,1
+1970,11,2026-11-27,Telefone,Informações,680,1
+1971,10,2026-11-27,E-mail,Financeiro,369,1
+1972,11,2026-11-27,Telefone,Financeiro,575,1
+1973,10,2026-11-27,Telefone,Suporte técnico,716,0
+1974,12,2026-11-27,Telefone,Financeiro,420,0
+1975,9,2026-11-27,Chat,Financeiro,579,1
+1976,11,2026-11-27,Telefone,Suporte técnico,557,1
+1977,12,2026-11-27,Telefone,Financeiro,437,1
+1978,4,2026-11-28,Chat,Cadastro,422,1
+1979,1,2026-11-28,Telefone,Suporte técnico,356,0
+1980,1,2026-11-28,Telefone,Financeiro,507,1
+1981,3,2026-11-28,Telefone,Informações,347,1
+1982,1,2026-11-28,Chat,Cadastro,448,1
+1983,3,2026-11-28,Telefone,Suporte técnico,238,1
+1984,3,2026-11-28,Telefone,Informações,407,1
+1985,6,2026-11-28,Telefone,Informações,471,1
+1986,8,2026-11-28,Chat,Suporte técnico,240,1
+1987,5,2026-11-28,Telefone,Suporte técnico,485,1
+1988,6,2026-11-28,Chat,Suporte técnico,530,1
+1989,8,2026-11-28,Telefone,Financeiro,520,1
+1990,5,2026-11-28,E-mail,Cadastro,368,1
+1991,7,2026-11-28,Telefone,Informações,236,1
+1992,6,2026-11-28,Telefone,Cadastro,264,0
+1993,8,2026-11-28,Telefone,Cadastro,296,1
+1994,6,2026-11-28,Telefone,Suporte técnico,417,1
+1995,7,2026-11-28,Chat,Informações,335,1
+1996,11,2026-11-28,Chat,Suporte técnico,319,1
+1997,10,2026-11-28,Telefone,Financeiro,475,1
+1998,10,2026-11-28,Telefone,Cadastro,486,1
+1999,12,2026-11-28,Chat,Financeiro,656,0
+2000,11,2026-11-28,Telefone,Financeiro,505,0
+2001,3,2026-12-01,Telefone,Financeiro,491,1
+2002,2,2026-12-01,Telefone,Financeiro,522,1
+2003,3,2026-12-01,Chat,Financeiro,414,1
+2004,2,2026-12-01,Telefone,Suporte técnico,433,1
+2005,1,2026-12-01,Telefone,Suporte técnico,342,1
+2006,8,2026-12-01,Telefone,Cadastro,237,0
+2007,6,2026-12-01,Telefone,Financeiro,289,1
+2008,5,2026-12-01,Chat,Cadastro,287,1
+2009,8,2026-12-01,Chat,Cadastro,347,1
+2010,8,2026-12-01,Chat,Informações,300,1
+2011,8,2026-12-01,Telefone,Informações,341,1
+2012,6,2026-12-01,Chat,Suporte técnico,562,1
+2013,5,2026-12-01,Chat,Suporte técnico,234,0
+2014,6,2026-12-01,Telefone,Financeiro,323,1
+2015,12,2026-12-01,Telefone,Suporte técnico,337,1
+2016,1,2026-12-02,Telefone,Informações,587,1
+2017,1,2026-12-02,Chat,Financeiro,414,1
+2018,1,2026-12-02,E-mail,Financeiro,339,1
+2019,1,2026-12-02,Telefone,Informações,334,0
+2020,1,2026-12-02,Chat,Suporte técnico,276,1
+2021,2,2026-12-02,E-mail,Suporte técnico,167,0
+2022,1,2026-12-02,Chat,Financeiro,595,1
+2023,5,2026-12-02,Chat,Informações,416,1
+2024,6,2026-12-02,Telefone,Suporte técnico,512,1
+2025,8,2026-12-02,Telefone,Cadastro,265,1
+2026,6,2026-12-02,E-mail,Suporte técnico,439,1
+2027,5,2026-12-02,Chat,Financeiro,493,1
+2028,10,2026-12-02,Chat,Informações,449,1
+2029,11,2026-12-02,Chat,Cadastro,422,1
+2030,3,2026-12-03,Telefone,Financeiro,380,1
+2031,1,2026-12-03,Chat,Suporte técnico,282,1
+2032,4,2026-12-03,Chat,Financeiro,295,1
+2033,2,2026-12-03,Telefone,Suporte técnico,337,1
+2034,1,2026-12-03,Chat,Cadastro,338,1
+2035,8,2026-12-03,Chat,Suporte técnico,409,1
+2036,7,2026-12-03,Chat,Financeiro,428,1
+2037,5,2026-12-03,Telefone,Suporte técnico,317,0
+2038,8,2026-12-03,Telefone,Financeiro,410,1
+2039,6,2026-12-03,Telefone,Financeiro,227,1
+2040,7,2026-12-03,Telefone,Financeiro,197,1
+2041,5,2026-12-03,Telefone,Suporte técnico,377,1
+2042,8,2026-12-03,Telefone,Informações,182,1
+2043,5,2026-12-03,Chat,Suporte técnico,328,0
+2044,9,2026-12-03,Chat,Financeiro,671,0
+2045,11,2026-12-03,Chat,Financeiro,748,1
+2046,11,2026-12-03,Chat,Cadastro,646,1
+2047,1,2026-12-04,Chat,Financeiro,362,1
+2048,3,2026-12-04,E-mail,Suporte técnico,447,1
+2049,1,2026-12-04,Chat,Financeiro,459,0
+2050,1,2026-12-04,Chat,Suporte técnico,408,0
+2051,7,2026-12-04,E-mail,Suporte técnico,248,1
+2052,8,2026-12-04,Chat,Cadastro,336,1
+2053,6,2026-12-04,Chat,Financeiro,297,0
+2054,7,2026-12-04,E-mail,Cadastro,449,1
+2055,7,2026-12-04,Chat,Suporte técnico,444,1
+2056,5,2026-12-04,E-mail,Financeiro,505,1
+2057,6,2026-12-04,Chat,Financeiro,449,1
+2058,8,2026-12-04,Telefone,Suporte técnico,560,1
+2059,8,2026-12-04,Telefone,Cadastro,354,1
+2060,5,2026-12-04,Chat,Suporte técnico,245,1
+2061,12,2026-12-04,Telefone,Informações,474,0
+2062,11,2026-12-04,Chat,Financeiro,609,1
+2063,12,2026-12-04,Chat,Financeiro,425,1
+2064,1,2026-12-05,Chat,Financeiro,549,0
+2065,4,2026-12-05,Telefone,Suporte técnico,352,1
+2066,1,2026-12-05,Telefone,Financeiro,431,0
+2067,2,2026-12-05,Telefone,Financeiro,341,1
+2068,2,2026-12-05,Telefone,Financeiro,355,0
+2069,3,2026-12-05,Telefone,Cadastro,471,1
+2070,4,2026-12-05,Chat,Cadastro,403,1
+2071,4,2026-12-05,Chat,Financeiro,492,1
+2072,7,2026-12-05,Chat,Financeiro,361,1
+2073,7,2026-12-05,Chat,Cadastro,524,1
+2074,6,2026-12-05,E-mail,Cadastro,385,1
+2075,10,2026-12-05,Chat,Financeiro,420,1
+2076,11,2026-12-05,Telefone,Suporte técnico,571,1
+2077,12,2026-12-05,E-mail,Informações,504,1
+2078,11,2026-12-05,Chat,Suporte técnico,423,1
+2079,9,2026-12-05,E-mail,Financeiro,498,1
+2080,9,2026-12-05,Chat,Suporte técnico,413,1
+2081,1,2026-12-06,Chat,Financeiro,468,0
+2082,1,2026-12-06,Telefone,Financeiro,232,1
+2083,2,2026-12-06,Telefone,Informações,443,1
+2084,4,2026-12-06,Chat,Financeiro,577,0
+2085,2,2026-12-06,Telefone,Informações,590,1
+2086,8,2026-12-06,Chat,Financeiro,321,1
+2087,6,2026-12-06,Telefone,Cadastro,439,1
+2088,6,2026-12-06,Chat,Cadastro,394,1
+2089,8,2026-12-06,Chat,Financeiro,207,1
+2090,8,2026-12-06,Telefone,Financeiro,465,0
+2091,6,2026-12-06,Telefone,Suporte técnico,135,1
+2092,11,2026-12-06,Telefone,Cadastro,428,1
+2093,11,2026-12-06,Telefone,Suporte técnico,592,0
+2094,10,2026-12-06,Telefone,Informações,519,1
+2095,11,2026-12-06,E-mail,Financeiro,486,0
+2096,10,2026-12-06,Chat,Cadastro,373,0
+2097,3,2026-12-07,Chat,Cadastro,396,1
+2098,1,2026-12-07,Chat,Cadastro,459,0
+2099,2,2026-12-07,Telefone,Financeiro,563,1
+2100,3,2026-12-07,Telefone,Financeiro,518,0
+2101,5,2026-12-07,E-mail,Informações,489,1
+2102,7,2026-12-07,Telefone,Suporte técnico,319,1
+2103,11,2026-12-07,Chat,Suporte técnico,627,1
+2104,11,2026-12-07,Chat,Financeiro,606,1
+2105,10,2026-12-07,E-mail,Cadastro,469,0
+2106,9,2026-12-07,Chat,Suporte técnico,512,1
+2107,11,2026-12-07,Telefone,Financeiro,319,1
+2108,3,2026-12-08,Telefone,Financeiro,454,0
+2109,3,2026-12-08,Telefone,Suporte técnico,514,1
+2110,2,2026-12-08,E-mail,Cadastro,455,0
+2111,3,2026-12-08,Telefone,Cadastro,275,1
+2112,3,2026-12-08,Telefone,Cadastro,433,0
+2113,4,2026-12-08,Telefone,Financeiro,261,1
+2114,3,2026-12-08,Telefone,Financeiro,540,1
+2115,2,2026-12-08,Telefone,Cadastro,373,0
+2116,1,2026-12-08,Telefone,Suporte técnico,576,1
+2117,3,2026-12-08,Telefone,Financeiro,155,1
+2118,5,2026-12-08,Chat,Suporte técnico,422,1
+2119,5,2026-12-08,Telefone,Financeiro,279,1
+2120,7,2026-12-08,Chat,Suporte técnico,363,1
+2121,8,2026-12-08,Telefone,Suporte técnico,362,1
+2122,5,2026-12-08,Chat,Suporte técnico,305,0
+2123,8,2026-12-08,Telefone,Cadastro,372,0
+2124,8,2026-12-08,Telefone,Suporte técnico,319,1
+2125,8,2026-12-08,Telefone,Suporte técnico,443,1
+2126,8,2026-12-08,Telefone,Financeiro,503,1
+2127,12,2026-12-08,Chat,Financeiro,536,1
+2128,10,2026-12-08,Telefone,Financeiro,424,1
+2129,2,2026-12-09,Chat,Suporte técnico,397,1
+2130,3,2026-12-09,Chat,Cadastro,545,1
+2131,4,2026-12-09,Telefone,Financeiro,425,1
+2132,3,2026-12-09,E-mail,Suporte técnico,471,1
+2133,2,2026-12-09,Chat,Financeiro,416,1
+2134,3,2026-12-09,Chat,Financeiro,560,1
+2135,4,2026-12-09,Telefone,Suporte técnico,309,1
+2136,5,2026-12-09,Chat,Financeiro,405,1
+2137,7,2026-12-09,Chat,Suporte técnico,410,1
+2138,8,2026-12-09,Telefone,Suporte técnico,362,0
+2139,5,2026-12-09,E-mail,Cadastro,426,1
+2140,8,2026-12-09,Chat,Suporte técnico,310,0
+2141,8,2026-12-09,Chat,Financeiro,184,1
+2142,6,2026-12-09,Telefone,Suporte técnico,440,1
+2143,5,2026-12-09,Telefone,Financeiro,352,1
+2144,10,2026-12-09,Telefone,Cadastro,459,0
+2145,12,2026-12-09,Telefone,Suporte técnico,548,0
+2146,4,2026-12-10,Chat,Suporte técnico,321,1
+2147,3,2026-12-10,Telefone,Suporte técnico,382,0
+2148,1,2026-12-10,E-mail,Informações,398,1
+2149,4,2026-12-10,Telefone,Suporte técnico,666,1
+2150,4,2026-12-10,Telefone,Suporte técnico,292,1
+2151,5,2026-12-10,Telefone,Financeiro,307,1
+2152,6,2026-12-10,Telefone,Suporte técnico,378,1
+2153,8,2026-12-10,Telefone,Financeiro,444,1
+2154,7,2026-12-10,Chat,Cadastro,275,1
+2155,12,2026-12-10,Chat,Suporte técnico,545,1
+2156,11,2026-12-10,Telefone,Cadastro,548,1
+2157,9,2026-12-10,Telefone,Financeiro,419,1
+2158,11,2026-12-10,Chat,Financeiro,596,1
+2159,11,2026-12-10,Telefone,Informações,481,1
+2160,2,2026-12-11,Telefone,Cadastro,312,1
+2161,2,2026-12-11,Telefone,Financeiro,430,1
+2162,6,2026-12-11,Telefone,Cadastro,380,1
+2163,8,2026-12-11,Chat,Informações,422,1
+2164,7,2026-12-11,Chat,Suporte técnico,475,1
+2165,6,2026-12-11,Chat,Cadastro,182,1
+2166,6,2026-12-11,Chat,Financeiro,421,1
+2167,5,2026-12-11,Telefone,Informações,426,1
+2168,11,2026-12-11,Chat,Informações,408,1
+2169,10,2026-12-11,Chat,Suporte técnico,289,1
+2170,12,2026-12-11,Telefone,Cadastro,732,1
+2171,3,2026-12-12,Chat,Suporte técnico,335,1
+2172,4,2026-12-12,Chat,Cadastro,321,1
+2173,3,2026-12-12,E-mail,Financeiro,383,1
+2174,2,2026-12-12,E-mail,Financeiro,379,0
+2175,3,2026-12-12,Telefone,Suporte técnico,424,1
+2176,6,2026-12-12,Chat,Financeiro,423,1
+2177,7,2026-12-12,Telefone,Financeiro,302,1
+2178,6,2026-12-12,Telefone,Financeiro,466,1
+2179,7,2026-12-12,Telefone,Suporte técnico,470,1
+2180,5,2026-12-12,Telefone,Suporte técnico,578,1
+2181,5,2026-12-12,Chat,Financeiro,301,1
+2182,5,2026-12-12,Chat,Financeiro,366,1
+2183,8,2026-12-12,Telefone,Suporte técnico,347,1
+2184,11,2026-12-12,Telefone,Cadastro,607,0
+2185,11,2026-12-12,Chat,Cadastro,632,1
+2186,11,2026-12-12,Chat,Cadastro,769,1
+2187,2,2026-12-13,Telefone,Financeiro,313,1
+2188,4,2026-12-13,Telefone,Suporte técnico,551,1
+2189,2,2026-12-13,Chat,Financeiro,449,1
+2190,3,2026-12-13,Telefone,Suporte técnico,478,1
+2191,1,2026-12-13,Chat,Suporte técnico,400,1
+2192,1,2026-12-13,E-mail,Suporte técnico,557,1
+2193,3,2026-12-13,Telefone,Informações,497,1
+2194,2,2026-12-13,Telefone,Cadastro,547,0
+2195,7,2026-12-13,Telefone,Financeiro,386,1
+2196,5,2026-12-13,Chat,Suporte técnico,570,1
+2197,5,2026-12-13,Chat,Financeiro,531,1
+2198,6,2026-12-13,Telefone,Informações,259,1
+2199,5,2026-12-13,Chat,Financeiro,404,0
+2200,8,2026-12-13,Chat,Cadastro,192,0
+2201,6,2026-12-13,E-mail,Financeiro,255,1
+2202,9,2026-12-13,Telefone,Cadastro,350,1
+2203,12,2026-12-13,Telefone,Suporte técnico,566,1
+2204,11,2026-12-13,Chat,Financeiro,566,1
+2205,9,2026-12-13,Chat,Suporte técnico,481,1
+2206,2,2026-12-14,Telefone,Suporte técnico,298,1
+2207,2,2026-12-14,Telefone,Suporte técnico,583,1
+2208,4,2026-12-14,Telefone,Cadastro,428,1
+2209,8,2026-12-14,Telefone,Financeiro,430,1
+2210,7,2026-12-14,Telefone,Suporte técnico,431,1
+2211,6,2026-12-14,Chat,Financeiro,390,1
+2212,6,2026-12-14,Telefone,Cadastro,223,1
+2213,7,2026-12-14,Chat,Financeiro,512,1
+2214,7,2026-12-14,Chat,Informações,198,1
+2215,8,2026-12-14,Chat,Informações,342,1
+2216,7,2026-12-14,Chat,Suporte técnico,308,1
+2217,10,2026-12-14,Telefone,Suporte técnico,573,1
+2218,12,2026-12-14,Chat,Suporte técnico,628,0
+2219,9,2026-12-14,Chat,Financeiro,382,0
+2220,9,2026-12-14,Telefone,Cadastro,551,1
+2221,12,2026-12-14,Chat,Financeiro,751,1
+2222,12,2026-12-14,Chat,Suporte técnico,537,1
+2223,3,2026-12-15,E-mail,Financeiro,170,1
+2224,4,2026-12-15,E-mail,Suporte técnico,463,1
+2225,3,2026-12-15,Chat,Financeiro,303,0
+2226,4,2026-12-15,Telefone,Financeiro,262,1
+2227,4,2026-12-15,Telefone,Suporte técnico,366,0
+2228,2,2026-12-15,Chat,Financeiro,381,1
+2229,6,2026-12-15,Telefone,Suporte técnico,454,0
+2230,5,2026-12-15,E-mail,Cadastro,274,1
+2231,5,2026-12-15,Telefone,Informações,314,1
+2232,8,2026-12-15,Telefone,Suporte técnico,274,1
+2233,7,2026-12-15,Chat,Suporte técnico,283,1
+2234,10,2026-12-15,Telefone,Financeiro,456,0
+2235,3,2026-12-16,Chat,Cadastro,164,1
+2236,2,2026-12-16,Chat,Financeiro,396,1
+2237,2,2026-12-16,Telefone,Suporte técnico,418,0
+2238,8,2026-12-16,Chat,Suporte técnico,219,1
+2239,5,2026-12-16,Chat,Financeiro,99,1
+2240,7,2026-12-16,E-mail,Financeiro,536,1
+2241,7,2026-12-16,Telefone,Financeiro,231,1
+2242,8,2026-12-16,E-mail,Financeiro,313,0
+2243,8,2026-12-16,Chat,Informações,468,1
+2244,6,2026-12-16,Telefone,Financeiro,414,1
+2245,8,2026-12-16,Telefone,Cadastro,385,1
+2246,7,2026-12-16,Telefone,Suporte técnico,311,1
+2247,8,2026-12-16,Chat,Cadastro,268,1
+2248,9,2026-12-16,Chat,Cadastro,602,0
+2249,10,2026-12-16,Chat,Financeiro,690,1
+2250,4,2026-12-17,E-mail,Suporte técnico,469,0
+2251,5,2026-12-17,Telefone,Suporte técnico,221,1
+2252,8,2026-12-17,Chat,Cadastro,405,1
+2253,11,2026-12-17,Chat,Suporte técnico,548,0
+2254,4,2026-12-18,Telefone,Informações,438,1
+2255,3,2026-12-18,Chat,Financeiro,330,1
+2256,1,2026-12-18,Telefone,Financeiro,672,1
+2257,3,2026-12-18,Chat,Financeiro,402,1
+2258,1,2026-12-18,Telefone,Suporte técnico,446,1
+2259,4,2026-12-18,E-mail,Suporte técnico,424,1
+2260,3,2026-12-18,Telefone,Financeiro,465,1
+2261,6,2026-12-18,Telefone,Financeiro,318,1
+2262,7,2026-12-18,Chat,Cadastro,282,1
+2263,10,2026-12-18,Telefone,Financeiro,531,1
+2264,4,2026-12-19,Telefone,Financeiro,460,1
+2265,3,2026-12-19,Chat,Suporte técnico,328,1
+2266,4,2026-12-19,Chat,Informações,345,1
+2267,4,2026-12-19,Telefone,Cadastro,507,1
+2268,4,2026-12-19,Chat,Cadastro,362,1
+2269,2,2026-12-19,Telefone,Financeiro,500,1
+2270,1,2026-12-19,Chat,Financeiro,449,1
+2271,4,2026-12-19,E-mail,Cadastro,522,1
+2272,6,2026-12-19,Chat,Informações,293,1
+2273,5,2026-12-19,Telefone,Financeiro,243,1
+2274,8,2026-12-19,Chat,Financeiro,243,1
+2275,5,2026-12-19,Chat,Cadastro,606,1
+2276,7,2026-12-19,E-mail,Cadastro,444,0
+2277,5,2026-12-19,Telefone,Informações,317,1
+2278,11,2026-12-19,Telefone,Cadastro,381,1
+2279,9,2026-12-19,Chat,Financeiro,540,0
+2280,2,2026-12-20,Telefone,Informações,452,1
+2281,1,2026-12-20,Chat,Financeiro,550,1
+2282,1,2026-12-20,Chat,Financeiro,389,1
+2283,7,2026-12-20,E-mail,Suporte técnico,403,1
+2284,5,2026-12-20,Telefone,Cadastro,163,1
+2285,6,2026-12-20,Chat,Cadastro,463,1
+2286,6,2026-12-20,Telefone,Cadastro,280,1
+2287,9,2026-12-20,Chat,Financeiro,549,1
+2288,11,2026-12-20,Chat,Financeiro,455,1
+2289,10,2026-12-20,Chat,Suporte técnico,272,1
+2290,11,2026-12-20,E-mail,Suporte técnico,583,1
+2291,4,2026-12-21,Telefone,Suporte técnico,478,1
+2292,4,2026-12-21,Telefone,Cadastro,279,1
+2293,2,2026-12-21,Chat,Suporte técnico,307,1
+2294,4,2026-12-21,Telefone,Cadastro,352,1
+2295,3,2026-12-21,Chat,Financeiro,412,1
+2296,6,2026-12-21,Chat,Financeiro,482,1
+2297,8,2026-12-21,Telefone,Cadastro,310,1
+2298,8,2026-12-21,Chat,Cadastro,507,1
+2299,5,2026-12-21,Chat,Cadastro,363,1
+2300,6,2026-12-21,Chat,Financeiro,526,1
+2301,6,2026-12-21,Chat,Financeiro,318,1
+2302,7,2026-12-21,Chat,Informações,346,0
+2303,6,2026-12-21,Telefone,Suporte técnico,430,1
+2304,10,2026-12-21,Telefone,Suporte técnico,196,0
+2305,9,2026-12-21,Chat,Suporte técnico,496,0
+2306,11,2026-12-21,Chat,Suporte técnico,400,0
+2307,1,2026-12-22,Telefone,Cadastro,441,0
+2308,7,2026-12-22,Telefone,Financeiro,310,1
+2309,5,2026-12-22,Telefone,Suporte técnico,339,1
+2310,6,2026-12-22,Telefone,Suporte técnico,286,1
+2311,7,2026-12-22,Chat,Financeiro,158,1
+2312,7,2026-12-22,Chat,Financeiro,134,1
+2313,7,2026-12-22,Telefone,Financeiro,411,0
+2314,7,2026-12-22,E-mail,Financeiro,298,1
+2315,9,2026-12-22,Telefone,Informações,449,1
+2316,11,2026-12-22,Telefone,Financeiro,526,0
+2317,4,2026-12-23,Telefone,Suporte técnico,398,0
+2318,3,2026-12-23,Chat,Cadastro,552,1
+2319,7,2026-12-23,Chat,Financeiro,366,1
+2320,7,2026-12-23,Chat,Financeiro,244,1
+2321,7,2026-12-23,Chat,Suporte técnico,416,1
+2322,11,2026-12-23,Chat,Financeiro,431,1
+2323,10,2026-12-23,Chat,Suporte técnico,483,1
+2324,9,2026-12-23,Telefone,Informações,505,1
+2325,12,2026-12-23,Chat,Financeiro,342,1
+2326,1,2026-12-24,Telefone,Suporte técnico,475,1
+2327,2,2026-12-24,Telefone,Financeiro,584,0
+2328,3,2026-12-24,Chat,Financeiro,634,1
+2329,6,2026-12-24,Telefone,Informações,327,1
+2330,5,2026-12-24,Chat,Financeiro,366,1
+2331,7,2026-12-24,E-mail,Suporte técnico,272,1
+2332,9,2026-12-24,Chat,Cadastro,389,1
+2333,12,2026-12-24,Telefone,Financeiro,279,1
+2334,9,2026-12-24,Telefone,Suporte técnico,428,1
+2335,11,2026-12-24,E-mail,Cadastro,497,1
+2336,10,2026-12-24,Chat,Financeiro,478,1
+2337,9,2026-12-24,Chat,Suporte técnico,475,0
+2338,12,2026-12-24,E-mail,Financeiro,562,1
+2339,2,2026-12-25,Telefone,Suporte técnico,395,0
+2340,1,2026-12-25,Telefone,Suporte técnico,535,1
+2341,2,2026-12-25,Telefone,Suporte técnico,556,1
+2342,2,2026-12-25,Chat,Suporte técnico,521,0
+2343,3,2026-12-25,E-mail,Informações,350,0
+2344,1,2026-12-25,Chat,Financeiro,496,1
+2345,6,2026-12-25,Telefone,Cadastro,222,1
+2346,6,2026-12-25,Telefone,Suporte técnico,313,1
+2347,7,2026-12-25,Telefone,Financeiro,465,1
+2348,7,2026-12-25,Chat,Financeiro,425,1
+2349,5,2026-12-25,Telefone,Suporte técnico,346,1
+2350,6,2026-12-25,Telefone,Suporte técnico,424,1
+2351,5,2026-12-25,Chat,Suporte técnico,521,1
+2352,12,2026-12-25,Telefone,Suporte técnico,359,1
+2353,9,2026-12-25,Chat,Financeiro,444,0
+2354,3,2026-12-26,Chat,Suporte técnico,333,1
+2355,3,2026-12-26,Telefone,Financeiro,369,0
+2356,4,2026-12-26,Chat,Financeiro,365,1
+2357,1,2026-12-26,Chat,Suporte técnico,368,0
+2358,3,2026-12-26,Chat,Financeiro,454,1
+2359,2,2026-12-26,Telefone,Suporte técnico,542,0
+2360,3,2026-12-26,Telefone,Financeiro,432,0
+2361,8,2026-12-26,Telefone,Financeiro,350,1
+2362,6,2026-12-26,E-mail,Financeiro,388,1
+2363,5,2026-12-26,Telefone,Suporte técnico,267,1
+2364,8,2026-12-26,Chat,Cadastro,319,1
+2365,6,2026-12-26,Telefone,Informações,489,1
+2366,6,2026-12-26,Telefone,Suporte técnico,224,1
+2367,6,2026-12-26,Chat,Suporte técnico,524,1
+2368,12,2026-12-26,Chat,Financeiro,536,0
+2369,11,2026-12-26,Telefone,Financeiro,312,1
+2370,11,2026-12-26,Telefone,Financeiro,699,0
+2371,2,2026-12-27,E-mail,Cadastro,496,1
+2372,1,2026-12-27,Chat,Financeiro,151,1
+2373,4,2026-12-27,Telefone,Suporte técnico,588,1
+2374,3,2026-12-27,Chat,Financeiro,487,0
+2375,4,2026-12-27,Telefone,Informações,379,1
+2376,3,2026-12-27,E-mail,Cadastro,434,1
+2377,8,2026-12-27,Telefone,Informações,338,1
+2378,8,2026-12-27,Telefone,Financeiro,320,1
+2379,7,2026-12-27,Chat,Financeiro,404,1
+2380,8,2026-12-27,Chat,Informações,415,1
+2381,8,2026-12-27,Telefone,Informações,487,1
+2382,7,2026-12-27,E-mail,Financeiro,413,0
+2383,6,2026-12-27,Chat,Cadastro,211,1
+2384,8,2026-12-27,Chat,Suporte técnico,370,1
+2385,8,2026-12-27,Chat,Suporte técnico,473,1
+2386,5,2026-12-27,Telefone,Suporte técnico,488,1
+2387,6,2026-12-27,Chat,Cadastro,197,1
+2388,5,2026-12-27,Telefone,Informações,367,1
+2389,10,2026-12-27,Telefone,Cadastro,516,1
+2390,4,2026-12-28,Telefone,Cadastro,493,1
+2391,2,2026-12-28,Chat,Financeiro,631,1
+2392,2,2026-12-28,E-mail,Financeiro,488,1
+2393,1,2026-12-28,Chat,Cadastro,505,0
+2394,7,2026-12-28,E-mail,Financeiro,463,1
+2395,8,2026-12-28,Telefone,Financeiro,355,1
+2396,6,2026-12-28,Telefone,Cadastro,411,1
+2397,5,2026-12-28,Chat,Suporte técnico,577,1
+2398,6,2026-12-28,Chat,Financeiro,308,1
+2399,11,2026-12-28,Telefone,Suporte técnico,594,1
+2400,9,2026-12-28,Telefone,Cadastro,518,1
